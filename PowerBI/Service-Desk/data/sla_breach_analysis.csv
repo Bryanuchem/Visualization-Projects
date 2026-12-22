@@ -1,0 +1,1514 @@
+Ticket_ID,Breach_Reason,Root_Cause_Category,Preventable,Delay_Hours,Responsible_Team,Severity
+T00011,Engineer Workload,People,Yes,1.69,Infrastructure,Minor
+T00013,Third-Party Dependency,Vendor,No,1.86,Infrastructure,Minor
+T00015,Complex Investigation,Technology,No,0.96,Cloud,Minor
+T00018,Vendor Dependency,Vendor,No,4.03,Infrastructure,Moderate
+T00025,Awaiting Customer Response,Customer,No,3.43,Support,Minor
+T00042,Awaiting Customer Response,Customer,No,1.1,Network,Minor
+T00065,Awaiting Customer Response,Customer,No,24.06,Support,Major
+T00072,Network Outage,Technology,No,13.95,Cloud,Major
+T00074,Vendor Dependency,Vendor,No,2.48,Cloud,Minor
+T00075,Complex Investigation,Technology,No,0.14,Support,Minor
+T00093,Awaiting Customer Response,Customer,No,5.18,Infrastructure,Moderate
+T00097,Third-Party Dependency,Vendor,No,7.87,Infrastructure,Moderate
+T00098,Network Outage,Technology,No,2.56,Cloud,Minor
+T00100,Incorrect Ticket Assignment,Process,Yes,6.58,Cybersecurity,Moderate
+T00101,Incorrect Ticket Assignment,Process,Yes,3.95,Infrastructure,Minor
+T00107,Incorrect Ticket Assignment,Process,Yes,6.21,Support,Moderate
+T00126,Resource Shortage,People,Yes,1.52,Infrastructure,Minor
+T00143,Vendor Dependency,Vendor,No,22.98,Support,Major
+T00146,Engineer Workload,People,Yes,0.91,Cloud,Minor
+T00148,Resource Shortage,People,Yes,14.99,Infrastructure,Major
+T00156,Vendor Dependency,Vendor,No,3.37,Support,Minor
+T00165,Awaiting Customer Response,Customer,No,52.44,Cloud,Major
+T00167,Resource Shortage,People,Yes,40.54,Cybersecurity,Major
+T00174,Engineer Workload,People,Yes,6.07,Support,Moderate
+T00186,Engineer Workload,People,Yes,35.0,Cybersecurity,Major
+T00209,Complex Investigation,Technology,No,9.06,Cybersecurity,Moderate
+T00217,Incorrect Ticket Assignment,Process,Yes,3.28,Network,Minor
+T00224,Engineer Workload,People,Yes,1.4,Infrastructure,Minor
+T00230,Vendor Dependency,Vendor,No,3.0,Support,Minor
+T00234,Awaiting Customer Response,Customer,No,0.21,Cybersecurity,Minor
+T00249,Vendor Dependency,Vendor,No,61.52,Network,Major
+T00260,Awaiting Customer Response,Customer,No,0.92,Cloud,Minor
+T00264,Awaiting Customer Response,Customer,No,3.24,Support,Minor
+T00267,Change Approval Delay,Process,Yes,2.15,Cybersecurity,Minor
+T00283,Third-Party Dependency,Vendor,No,3.45,Infrastructure,Minor
+T00287,Complex Investigation,Technology,No,1.65,Network,Minor
+T00290,Resource Shortage,People,Yes,0.92,Cybersecurity,Minor
+T00294,Awaiting Customer Response,Customer,No,2.44,Infrastructure,Minor
+T00301,Complex Investigation,Technology,No,3.77,Cybersecurity,Minor
+T00307,Engineer Workload,People,Yes,1.39,Support,Minor
+T00315,Awaiting Customer Response,Customer,No,0.16,Support,Minor
+T00318,Engineer Workload,People,Yes,3.52,Support,Minor
+T00324,Awaiting Customer Response,Customer,No,2.13,Network,Minor
+T00326,Change Approval Delay,Process,Yes,7.4,Support,Moderate
+T00338,Incorrect Ticket Assignment,Process,Yes,23.51,Infrastructure,Major
+T00339,Parts Availability,Vendor,No,32.59,Cybersecurity,Major
+T00341,Resource Shortage,People,Yes,27.19,Cloud,Major
+T00358,Vendor Dependency,Vendor,No,3.41,Infrastructure,Minor
+T00372,Vendor Dependency,Vendor,No,1.12,Infrastructure,Minor
+T00377,Incorrect Ticket Assignment,Process,Yes,3.33,Support,Minor
+T00379,Third-Party Dependency,Vendor,No,49.5,Network,Major
+T00381,Complex Investigation,Technology,No,0.64,Cybersecurity,Minor
+T00382,Change Approval Delay,Process,Yes,0.3,Network,Minor
+T00394,Network Outage,Technology,No,2.37,Cybersecurity,Minor
+T00395,Vendor Dependency,Vendor,No,8.66,Cybersecurity,Moderate
+T00404,Change Approval Delay,Process,Yes,0.17,Network,Minor
+T00409,Awaiting Customer Response,Customer,No,0.98,Infrastructure,Minor
+T00419,Incorrect Ticket Assignment,Process,Yes,52.92,Cybersecurity,Major
+T00429,Awaiting Customer Response,Customer,No,41.64,Network,Major
+T00431,Resource Shortage,People,Yes,4.58,Cybersecurity,Moderate
+T00433,Engineer Workload,People,Yes,4.78,Cloud,Moderate
+T00439,Incorrect Ticket Assignment,Process,Yes,4.74,Infrastructure,Moderate
+T00445,Network Outage,Technology,No,3.61,Support,Minor
+T00447,Resource Shortage,People,Yes,2.41,Cybersecurity,Minor
+T00451,Resource Shortage,People,Yes,20.79,Cloud,Major
+T00454,Vendor Dependency,Vendor,No,40.1,Support,Major
+T00455,Awaiting Customer Response,Customer,No,73.73,Support,Major
+T00456,Complex Investigation,Technology,No,28.27,Cybersecurity,Major
+T00461,Awaiting Customer Response,Customer,No,15.22,Network,Major
+T00464,Third-Party Dependency,Vendor,No,0.67,Cybersecurity,Minor
+T00471,Complex Investigation,Technology,No,2.88,Cloud,Minor
+T00477,Incorrect Ticket Assignment,Process,Yes,1.85,Support,Minor
+T00479,Awaiting Customer Response,Customer,No,5.58,Cybersecurity,Moderate
+T00490,Complex Investigation,Technology,No,9.69,Network,Moderate
+T00497,Complex Investigation,Technology,No,34.14,Cybersecurity,Major
+T00498,Complex Investigation,Technology,No,2.06,Infrastructure,Minor
+T00501,Complex Investigation,Technology,No,0.13,Network,Minor
+T00513,Awaiting Customer Response,Customer,No,0.65,Cloud,Minor
+T00526,Resource Shortage,People,Yes,5.8,Support,Moderate
+T00538,Awaiting Customer Response,Customer,No,6.46,Cybersecurity,Moderate
+T00543,Network Outage,Technology,No,24.01,Network,Major
+T00549,Parts Availability,Vendor,No,3.38,Infrastructure,Minor
+T00553,Resource Shortage,People,Yes,0.76,Network,Minor
+T00555,Awaiting Customer Response,Customer,No,12.58,Infrastructure,Major
+T00570,Resource Shortage,People,Yes,1.79,Cloud,Minor
+T00574,Resource Shortage,People,Yes,1.64,Support,Minor
+T00575,Complex Investigation,Technology,No,4.11,Cloud,Moderate
+T00584,Parts Availability,Vendor,No,1.13,Cybersecurity,Minor
+T00585,Network Outage,Technology,No,0.75,Network,Minor
+T00586,Engineer Workload,People,Yes,18.43,Infrastructure,Major
+T00589,Awaiting Customer Response,Customer,No,0.51,Infrastructure,Minor
+T00594,Complex Investigation,Technology,No,4.64,Network,Moderate
+T00596,Complex Investigation,Technology,No,0.45,Network,Minor
+T00598,Vendor Dependency,Vendor,No,5.36,Cybersecurity,Moderate
+T00610,Complex Investigation,Technology,No,0.7,Cloud,Minor
+T00612,Engineer Workload,People,Yes,0.4,Infrastructure,Minor
+T00619,Vendor Dependency,Vendor,No,6.78,Cybersecurity,Moderate
+T00622,Engineer Workload,People,Yes,2.58,Cloud,Minor
+T00629,Awaiting Customer Response,Customer,No,1.74,Cybersecurity,Minor
+T00638,Awaiting Customer Response,Customer,No,2.55,Infrastructure,Minor
+T00640,Awaiting Customer Response,Customer,No,42.65,Network,Major
+T00642,Parts Availability,Vendor,No,1.52,Network,Minor
+T00651,Resource Shortage,People,Yes,49.57,Cloud,Major
+T00652,Engineer Workload,People,Yes,16.37,Support,Major
+T00673,Change Approval Delay,Process,Yes,2.95,Cloud,Minor
+T00674,Incorrect Ticket Assignment,Process,Yes,17.01,Support,Major
+T00687,Engineer Workload,People,Yes,5.33,Cybersecurity,Moderate
+T00690,Complex Investigation,Technology,No,31.32,Cybersecurity,Major
+T00693,Incorrect Ticket Assignment,Process,Yes,3.68,Infrastructure,Minor
+T00695,Awaiting Customer Response,Customer,No,0.12,Support,Minor
+T00706,Resource Shortage,People,Yes,1.97,Infrastructure,Minor
+T00709,Awaiting Customer Response,Customer,No,2.62,Network,Minor
+T00717,Change Approval Delay,Process,Yes,24.91,Support,Major
+T00718,Complex Investigation,Technology,No,0.56,Cloud,Minor
+T00720,Parts Availability,Vendor,No,0.63,Network,Minor
+T00728,Network Outage,Technology,No,7.63,Network,Moderate
+T00734,Complex Investigation,Technology,No,4.84,Cloud,Moderate
+T00737,Incorrect Ticket Assignment,Process,Yes,17.65,Network,Major
+T00753,Network Outage,Technology,No,40.47,Support,Major
+T00755,Vendor Dependency,Vendor,No,3.48,Infrastructure,Minor
+T00756,Complex Investigation,Technology,No,5.91,Network,Moderate
+T00759,Network Outage,Technology,No,19.69,Support,Major
+T00760,Resource Shortage,People,Yes,63.11,Cybersecurity,Major
+T00763,Awaiting Customer Response,Customer,No,0.39,Support,Minor
+T00768,Incorrect Ticket Assignment,Process,Yes,1.3,Infrastructure,Minor
+T00775,Engineer Workload,People,Yes,0.81,Support,Minor
+T00776,Complex Investigation,Technology,No,3.58,Cloud,Minor
+T00779,Network Outage,Technology,No,0.45,Infrastructure,Minor
+T00788,Awaiting Customer Response,Customer,No,2.8,Cybersecurity,Minor
+T00791,Engineer Workload,People,Yes,8.09,Cloud,Moderate
+T00805,Engineer Workload,People,Yes,0.08,Support,Minor
+T00814,Incorrect Ticket Assignment,Process,Yes,7.72,Infrastructure,Moderate
+T00818,Awaiting Customer Response,Customer,No,2.12,Cybersecurity,Minor
+T00824,Resource Shortage,People,Yes,0.8,Cloud,Minor
+T00827,Change Approval Delay,Process,Yes,1.95,Cybersecurity,Minor
+T00834,Resource Shortage,People,Yes,8.23,Support,Moderate
+T00840,Engineer Workload,People,Yes,3.46,Cybersecurity,Minor
+T00847,Complex Investigation,Technology,No,1.24,Network,Minor
+T00870,Engineer Workload,People,Yes,4.23,Cloud,Moderate
+T00871,Third-Party Dependency,Vendor,No,1.39,Cybersecurity,Minor
+T00873,Third-Party Dependency,Vendor,No,46.02,Support,Major
+T00874,Incorrect Ticket Assignment,Process,Yes,8.07,Support,Moderate
+T00879,Engineer Workload,People,Yes,13.71,Cybersecurity,Major
+T00885,Resource Shortage,People,Yes,6.05,Support,Moderate
+T00889,Resource Shortage,People,Yes,9.88,Infrastructure,Moderate
+T00900,Awaiting Customer Response,Customer,No,13.62,Infrastructure,Major
+T00913,Vendor Dependency,Vendor,No,17.16,Infrastructure,Major
+T00920,Engineer Workload,People,Yes,11.72,Network,Moderate
+T00921,Awaiting Customer Response,Customer,No,1.26,Cybersecurity,Minor
+T00925,Incorrect Ticket Assignment,Process,Yes,7.66,Network,Moderate
+T00929,Change Approval Delay,Process,Yes,0.53,Support,Minor
+T00933,Incorrect Ticket Assignment,Process,Yes,7.98,Network,Moderate
+T00935,Awaiting Customer Response,Customer,No,1.75,Support,Minor
+T00936,Engineer Workload,People,Yes,2.49,Support,Minor
+T00937,Third-Party Dependency,Vendor,No,0.01,Cloud,Minor
+T00940,Incorrect Ticket Assignment,Process,Yes,18.82,Infrastructure,Major
+T00951,Parts Availability,Vendor,No,3.61,Support,Minor
+T00955,Complex Investigation,Technology,No,3.16,Cloud,Minor
+T00957,Incorrect Ticket Assignment,Process,Yes,7.95,Infrastructure,Moderate
+T00965,Complex Investigation,Technology,No,1.25,Support,Minor
+T00966,Engineer Workload,People,Yes,0.82,Support,Minor
+T00975,Parts Availability,Vendor,No,3.06,Network,Minor
+T00988,Parts Availability,Vendor,No,2.66,Network,Minor
+T00990,Vendor Dependency,Vendor,No,0.62,Infrastructure,Minor
+T01009,Awaiting Customer Response,Customer,No,1.09,Support,Minor
+T01013,Network Outage,Technology,No,2.16,Cybersecurity,Minor
+T01026,Resource Shortage,People,Yes,18.44,Network,Major
+T01028,Incorrect Ticket Assignment,Process,Yes,0.41,Infrastructure,Minor
+T01051,Awaiting Customer Response,Customer,No,53.7,Support,Major
+T01072,Vendor Dependency,Vendor,No,0.58,Support,Minor
+T01094,Parts Availability,Vendor,No,9.69,Cybersecurity,Moderate
+T01102,Awaiting Customer Response,Customer,No,0.1,Infrastructure,Minor
+T01109,Engineer Workload,People,Yes,32.16,Support,Major
+T01115,Incorrect Ticket Assignment,Process,Yes,6.12,Network,Moderate
+T01116,Parts Availability,Vendor,No,1.5,Cybersecurity,Minor
+T01117,Awaiting Customer Response,Customer,No,0.11,Infrastructure,Minor
+T01118,Complex Investigation,Technology,No,2.44,Cybersecurity,Minor
+T01119,Engineer Workload,People,Yes,14.56,Network,Major
+T01128,Change Approval Delay,Process,Yes,4.33,Infrastructure,Moderate
+T01129,Awaiting Customer Response,Customer,No,4.69,Cybersecurity,Moderate
+T01133,Resource Shortage,People,Yes,7.14,Cloud,Moderate
+T01137,Awaiting Customer Response,Customer,No,0.6,Network,Minor
+T01144,Change Approval Delay,Process,Yes,0.76,Network,Minor
+T01147,Network Outage,Technology,No,1.47,Network,Minor
+T01148,Incorrect Ticket Assignment,Process,Yes,17.64,Cloud,Major
+T01149,Parts Availability,Vendor,No,20.71,Cloud,Major
+T01152,Complex Investigation,Technology,No,1.37,Support,Minor
+T01158,Vendor Dependency,Vendor,No,15.87,Cybersecurity,Major
+T01167,Vendor Dependency,Vendor,No,14.47,Support,Major
+T01179,Incorrect Ticket Assignment,Process,Yes,1.1,Cybersecurity,Minor
+T01194,Awaiting Customer Response,Customer,No,1.23,Cloud,Minor
+T01196,Network Outage,Technology,No,2.4,Cloud,Minor
+T01202,Change Approval Delay,Process,Yes,10.65,Support,Moderate
+T01204,Parts Availability,Vendor,No,8.87,Infrastructure,Moderate
+T01211,Resource Shortage,People,Yes,0.68,Support,Minor
+T01217,Resource Shortage,People,Yes,9.06,Cybersecurity,Moderate
+T01221,Complex Investigation,Technology,No,1.54,Support,Minor
+T01222,Network Outage,Technology,No,0.7,Network,Minor
+T01235,Network Outage,Technology,No,2.78,Cybersecurity,Minor
+T01236,Complex Investigation,Technology,No,8.53,Cybersecurity,Moderate
+T01240,Parts Availability,Vendor,No,12.17,Infrastructure,Major
+T01244,Awaiting Customer Response,Customer,No,1.7,Cloud,Minor
+T01247,Awaiting Customer Response,Customer,No,21.24,Cybersecurity,Major
+T01253,Network Outage,Technology,No,5.12,Cloud,Moderate
+T01277,Vendor Dependency,Vendor,No,1.15,Support,Minor
+T01287,Awaiting Customer Response,Customer,No,3.82,Network,Minor
+T01289,Awaiting Customer Response,Customer,No,7.91,Infrastructure,Moderate
+T01291,Parts Availability,Vendor,No,1.16,Cloud,Minor
+T01298,Awaiting Customer Response,Customer,No,0.06,Cybersecurity,Minor
+T01305,Awaiting Customer Response,Customer,No,1.94,Cloud,Minor
+T01310,Vendor Dependency,Vendor,No,4.97,Cybersecurity,Moderate
+T01322,Complex Investigation,Technology,No,9.33,Cloud,Moderate
+T01325,Parts Availability,Vendor,No,1.98,Cybersecurity,Minor
+T01331,Incorrect Ticket Assignment,Process,Yes,0.49,Support,Minor
+T01334,Complex Investigation,Technology,No,14.43,Cybersecurity,Major
+T01339,Incorrect Ticket Assignment,Process,Yes,4.46,Cybersecurity,Moderate
+T01344,Resource Shortage,People,Yes,0.83,Network,Minor
+T01345,Complex Investigation,Technology,No,1.6,Cybersecurity,Minor
+T01351,Parts Availability,Vendor,No,28.54,Network,Major
+T01361,Network Outage,Technology,No,43.82,Infrastructure,Major
+T01382,Parts Availability,Vendor,No,13.66,Network,Major
+T01383,Vendor Dependency,Vendor,No,0.02,Support,Minor
+T01389,Awaiting Customer Response,Customer,No,1.92,Network,Minor
+T01391,Engineer Workload,People,Yes,5.09,Infrastructure,Moderate
+T01397,Incorrect Ticket Assignment,Process,Yes,4.5,Support,Moderate
+T01401,Incorrect Ticket Assignment,Process,Yes,2.09,Cloud,Minor
+T01406,Third-Party Dependency,Vendor,No,0.69,Cloud,Minor
+T01417,Engineer Workload,People,Yes,7.66,Network,Moderate
+T01418,Network Outage,Technology,No,4.26,Network,Moderate
+T01429,Parts Availability,Vendor,No,0.69,Infrastructure,Minor
+T01433,Complex Investigation,Technology,No,3.74,Infrastructure,Minor
+T01435,Engineer Workload,People,Yes,28.76,Cybersecurity,Major
+T01442,Vendor Dependency,Vendor,No,1.01,Infrastructure,Minor
+T01461,Engineer Workload,People,Yes,6.01,Cybersecurity,Moderate
+T01469,Incorrect Ticket Assignment,Process,Yes,25.78,Support,Major
+T01474,Complex Investigation,Technology,No,31.34,Network,Major
+T01477,Resource Shortage,People,Yes,4.44,Support,Moderate
+T01481,Awaiting Customer Response,Customer,No,14.15,Infrastructure,Major
+T01482,Parts Availability,Vendor,No,1.76,Support,Minor
+T01496,Awaiting Customer Response,Customer,No,31.57,Support,Major
+T01517,Change Approval Delay,Process,Yes,2.95,Support,Minor
+T01523,Third-Party Dependency,Vendor,No,19.37,Infrastructure,Major
+T01529,Change Approval Delay,Process,Yes,2.69,Support,Minor
+T01558,Engineer Workload,People,Yes,3.76,Cybersecurity,Minor
+T01569,Awaiting Customer Response,Customer,No,5.6,Infrastructure,Moderate
+T01580,Change Approval Delay,Process,Yes,0.95,Support,Minor
+T01582,Engineer Workload,People,Yes,6.22,Infrastructure,Moderate
+T01583,Third-Party Dependency,Vendor,No,1.52,Cloud,Minor
+T01584,Third-Party Dependency,Vendor,No,8.89,Cybersecurity,Moderate
+T01587,Network Outage,Technology,No,75.04,Support,Major
+T01594,Resource Shortage,People,Yes,1.28,Cloud,Minor
+T01597,Engineer Workload,People,Yes,9.8,Cloud,Moderate
+T01630,Network Outage,Technology,No,0.11,Infrastructure,Minor
+T01633,Resource Shortage,People,Yes,16.85,Cloud,Major
+T01637,Awaiting Customer Response,Customer,No,38.12,Cybersecurity,Major
+T01638,Vendor Dependency,Vendor,No,2.66,Cybersecurity,Minor
+T01643,Change Approval Delay,Process,Yes,0.92,Network,Minor
+T01650,Complex Investigation,Technology,No,18.92,Cybersecurity,Major
+T01651,Vendor Dependency,Vendor,No,47.93,Cloud,Major
+T01656,Awaiting Customer Response,Customer,No,1.11,Cybersecurity,Minor
+T01659,Vendor Dependency,Vendor,No,2.76,Infrastructure,Minor
+T01661,Third-Party Dependency,Vendor,No,0.44,Network,Minor
+T01673,Awaiting Customer Response,Customer,No,52.58,Cloud,Major
+T01678,Engineer Workload,People,Yes,3.25,Network,Minor
+T01681,Network Outage,Technology,No,0.64,Cloud,Minor
+T01682,Complex Investigation,Technology,No,0.42,Infrastructure,Minor
+T01687,Complex Investigation,Technology,No,0.4,Network,Minor
+T01697,Complex Investigation,Technology,No,5.65,Support,Moderate
+T01710,Resource Shortage,People,Yes,11.12,Cloud,Moderate
+T01714,Resource Shortage,People,Yes,2.75,Support,Minor
+T01715,Complex Investigation,Technology,No,0.94,Network,Minor
+T01718,Complex Investigation,Technology,No,0.42,Support,Minor
+T01722,Network Outage,Technology,No,1.85,Support,Minor
+T01724,Change Approval Delay,Process,Yes,4.66,Network,Moderate
+T01725,Engineer Workload,People,Yes,1.24,Infrastructure,Minor
+T01726,Engineer Workload,People,Yes,2.33,Support,Minor
+T01729,Complex Investigation,Technology,No,62.49,Support,Major
+T01731,Parts Availability,Vendor,No,24.86,Infrastructure,Major
+T01737,Complex Investigation,Technology,No,22.13,Support,Major
+T01744,Complex Investigation,Technology,No,0.58,Support,Minor
+T01745,Network Outage,Technology,No,0.01,Support,Minor
+T01747,Resource Shortage,People,Yes,0.4,Cybersecurity,Minor
+T01764,Engineer Workload,People,Yes,9.9,Infrastructure,Moderate
+T01765,Awaiting Customer Response,Customer,No,2.66,Support,Minor
+T01767,Vendor Dependency,Vendor,No,2.41,Infrastructure,Minor
+T01771,Awaiting Customer Response,Customer,No,2.2,Cloud,Minor
+T01774,Engineer Workload,People,Yes,6.2,Cloud,Moderate
+T01776,Vendor Dependency,Vendor,No,0.31,Support,Minor
+T01779,Resource Shortage,People,Yes,3.04,Infrastructure,Minor
+T01793,Vendor Dependency,Vendor,No,1.14,Infrastructure,Minor
+T01799,Awaiting Customer Response,Customer,No,9.02,Infrastructure,Moderate
+T01804,Awaiting Customer Response,Customer,No,22.77,Cybersecurity,Major
+T01809,Network Outage,Technology,No,1.22,Cloud,Minor
+T01822,Engineer Workload,People,Yes,11.82,Infrastructure,Moderate
+T01827,Awaiting Customer Response,Customer,No,0.45,Infrastructure,Minor
+T01834,Vendor Dependency,Vendor,No,58.65,Cybersecurity,Major
+T01861,Complex Investigation,Technology,No,16.91,Cybersecurity,Major
+T01865,Incorrect Ticket Assignment,Process,Yes,0.53,Infrastructure,Minor
+T01874,Parts Availability,Vendor,No,0.99,Network,Minor
+T01875,Awaiting Customer Response,Customer,No,52.15,Infrastructure,Major
+T01879,Awaiting Customer Response,Customer,No,1.75,Infrastructure,Minor
+T01884,Vendor Dependency,Vendor,No,1.03,Cybersecurity,Minor
+T01887,Vendor Dependency,Vendor,No,3.82,Cybersecurity,Minor
+T01890,Parts Availability,Vendor,No,2.23,Infrastructure,Minor
+T01894,Complex Investigation,Technology,No,64.61,Infrastructure,Major
+T01914,Third-Party Dependency,Vendor,No,2.94,Infrastructure,Minor
+T01922,Engineer Workload,People,Yes,1.81,Cybersecurity,Minor
+T01926,Resource Shortage,People,Yes,0.44,Infrastructure,Minor
+T01932,Complex Investigation,Technology,No,1.14,Infrastructure,Minor
+T01935,Incorrect Ticket Assignment,Process,Yes,5.8,Support,Moderate
+T01937,Engineer Workload,People,Yes,0.13,Network,Minor
+T01957,Awaiting Customer Response,Customer,No,0.68,Cloud,Minor
+T01959,Awaiting Customer Response,Customer,No,0.62,Network,Minor
+T01960,Third-Party Dependency,Vendor,No,6.1,Support,Moderate
+T01961,Network Outage,Technology,No,18.26,Cloud,Major
+T01964,Complex Investigation,Technology,No,31.07,Infrastructure,Major
+T01968,Engineer Workload,People,Yes,3.56,Support,Minor
+T01974,Awaiting Customer Response,Customer,No,0.29,Infrastructure,Minor
+T01979,Awaiting Customer Response,Customer,No,2.76,Cybersecurity,Minor
+T01982,Incorrect Ticket Assignment,Process,Yes,0.35,Support,Minor
+T01987,Vendor Dependency,Vendor,No,7.96,Cybersecurity,Moderate
+T02000,Complex Investigation,Technology,No,4.0,Support,Minor
+T02010,Parts Availability,Vendor,No,4.74,Support,Moderate
+T02014,Incorrect Ticket Assignment,Process,Yes,5.3,Cybersecurity,Moderate
+T02020,Third-Party Dependency,Vendor,No,5.04,Cloud,Moderate
+T02028,Complex Investigation,Technology,No,72.49,Network,Major
+T02040,Vendor Dependency,Vendor,No,11.81,Infrastructure,Moderate
+T02045,Vendor Dependency,Vendor,No,0.48,Support,Minor
+T02056,Engineer Workload,People,Yes,8.83,Infrastructure,Moderate
+T02059,Incorrect Ticket Assignment,Process,Yes,7.81,Cybersecurity,Moderate
+T02060,Resource Shortage,People,Yes,0.89,Infrastructure,Minor
+T02069,Complex Investigation,Technology,No,5.52,Cybersecurity,Moderate
+T02077,Awaiting Customer Response,Customer,No,3.86,Infrastructure,Minor
+T02083,Awaiting Customer Response,Customer,No,2.79,Network,Minor
+T02086,Awaiting Customer Response,Customer,No,24.4,Network,Major
+T02096,Awaiting Customer Response,Customer,No,2.46,Network,Minor
+T02100,Network Outage,Technology,No,6.05,Network,Moderate
+T02102,Complex Investigation,Technology,No,39.99,Network,Major
+T02105,Engineer Workload,People,Yes,1.66,Network,Minor
+T02108,Awaiting Customer Response,Customer,No,10.89,Cybersecurity,Moderate
+T02126,Engineer Workload,People,Yes,20.86,Support,Major
+T02132,Engineer Workload,People,Yes,1.44,Infrastructure,Minor
+T02139,Awaiting Customer Response,Customer,No,136.64,Network,Major
+T02142,Engineer Workload,People,Yes,2.7,Cybersecurity,Minor
+T02144,Engineer Workload,People,Yes,9.45,Cybersecurity,Moderate
+T02154,Vendor Dependency,Vendor,No,2.63,Cybersecurity,Minor
+T02156,Parts Availability,Vendor,No,21.24,Support,Major
+T02159,Awaiting Customer Response,Customer,No,0.59,Infrastructure,Minor
+T02168,Engineer Workload,People,Yes,33.18,Support,Major
+T02174,Parts Availability,Vendor,No,7.5,Cloud,Moderate
+T02181,Engineer Workload,People,Yes,0.58,Cybersecurity,Minor
+T02182,Network Outage,Technology,No,0.64,Cloud,Minor
+T02195,Parts Availability,Vendor,No,1.06,Network,Minor
+T02197,Awaiting Customer Response,Customer,No,0.06,Network,Minor
+T02207,Awaiting Customer Response,Customer,No,7.45,Support,Moderate
+T02208,Parts Availability,Vendor,No,8.08,Infrastructure,Moderate
+T02226,Awaiting Customer Response,Customer,No,6.98,Cloud,Moderate
+T02233,Vendor Dependency,Vendor,No,2.57,Infrastructure,Minor
+T02234,Change Approval Delay,Process,Yes,9.46,Support,Moderate
+T02238,Vendor Dependency,Vendor,No,5.21,Network,Moderate
+T02251,Engineer Workload,People,Yes,0.03,Infrastructure,Minor
+T02275,Parts Availability,Vendor,No,3.83,Infrastructure,Minor
+T02277,Engineer Workload,People,Yes,1.74,Network,Minor
+T02285,Vendor Dependency,Vendor,No,2.24,Cloud,Minor
+T02289,Change Approval Delay,Process,Yes,98.72,Network,Major
+T02291,Engineer Workload,People,Yes,6.56,Infrastructure,Moderate
+T02292,Third-Party Dependency,Vendor,No,5.56,Cloud,Moderate
+T02293,Change Approval Delay,Process,Yes,3.72,Cloud,Minor
+T02318,Incorrect Ticket Assignment,Process,Yes,67.24,Network,Major
+T02324,Awaiting Customer Response,Customer,No,4.08,Infrastructure,Moderate
+T02325,Awaiting Customer Response,Customer,No,12.15,Support,Major
+T02327,Awaiting Customer Response,Customer,No,0.34,Infrastructure,Minor
+T02331,Awaiting Customer Response,Customer,No,1.35,Cybersecurity,Minor
+T02344,Complex Investigation,Technology,No,1.58,Support,Minor
+T02358,Awaiting Customer Response,Customer,No,14.18,Cloud,Major
+T02361,Resource Shortage,People,Yes,1.75,Support,Minor
+T02365,Network Outage,Technology,No,0.4,Cloud,Minor
+T02371,Awaiting Customer Response,Customer,No,40.26,Cloud,Major
+T02372,Complex Investigation,Technology,No,3.29,Support,Minor
+T02374,Resource Shortage,People,Yes,4.82,Cloud,Moderate
+T02378,Awaiting Customer Response,Customer,No,0.06,Cloud,Minor
+T02379,Complex Investigation,Technology,No,36.91,Cybersecurity,Major
+T02387,Parts Availability,Vendor,No,3.91,Infrastructure,Minor
+T02388,Network Outage,Technology,No,2.72,Infrastructure,Minor
+T02390,Complex Investigation,Technology,No,4.12,Cybersecurity,Moderate
+T02394,Complex Investigation,Technology,No,1.54,Support,Minor
+T02403,Resource Shortage,People,Yes,5.04,Network,Moderate
+T02404,Awaiting Customer Response,Customer,No,0.98,Network,Minor
+T02414,Complex Investigation,Technology,No,8.5,Network,Moderate
+T02415,Complex Investigation,Technology,No,2.12,Cybersecurity,Minor
+T02416,Third-Party Dependency,Vendor,No,2.76,Cybersecurity,Minor
+T02426,Engineer Workload,People,Yes,42.86,Cloud,Major
+T02438,Engineer Workload,People,Yes,6.3,Network,Moderate
+T02440,Complex Investigation,Technology,No,94.96,Support,Major
+T02451,Resource Shortage,People,Yes,0.9,Support,Minor
+T02455,Change Approval Delay,Process,Yes,4.33,Network,Moderate
+T02457,Network Outage,Technology,No,4.65,Network,Moderate
+T02461,Engineer Workload,People,Yes,3.2,Network,Minor
+T02466,Complex Investigation,Technology,No,3.05,Cybersecurity,Minor
+T02469,Complex Investigation,Technology,No,11.07,Cybersecurity,Moderate
+T02472,Awaiting Customer Response,Customer,No,6.16,Cybersecurity,Moderate
+T02485,Change Approval Delay,Process,Yes,4.14,Infrastructure,Moderate
+T02499,Engineer Workload,People,Yes,16.76,Support,Major
+T02507,Network Outage,Technology,No,6.47,Support,Moderate
+T02514,Resource Shortage,People,Yes,0.51,Cloud,Minor
+T02516,Network Outage,Technology,No,5.6,Cybersecurity,Moderate
+T02546,Engineer Workload,People,Yes,3.81,Infrastructure,Minor
+T02548,Awaiting Customer Response,Customer,No,2.03,Infrastructure,Minor
+T02549,Change Approval Delay,Process,Yes,39.55,Support,Major
+T02557,Awaiting Customer Response,Customer,No,47.43,Cybersecurity,Major
+T02558,Resource Shortage,People,Yes,0.02,Cloud,Minor
+T02566,Third-Party Dependency,Vendor,No,5.15,Cybersecurity,Moderate
+T02578,Third-Party Dependency,Vendor,No,6.29,Network,Moderate
+T02583,Vendor Dependency,Vendor,No,6.22,Cybersecurity,Moderate
+T02611,Parts Availability,Vendor,No,5.34,Network,Moderate
+T02620,Engineer Workload,People,Yes,0.55,Network,Minor
+T02626,Resource Shortage,People,Yes,3.65,Cloud,Minor
+T02638,Resource Shortage,People,Yes,1.53,Support,Minor
+T02644,Parts Availability,Vendor,No,4.78,Cybersecurity,Moderate
+T02649,Complex Investigation,Technology,No,34.95,Network,Major
+T02654,Complex Investigation,Technology,No,10.73,Cybersecurity,Moderate
+T02657,Complex Investigation,Technology,No,0.33,Support,Minor
+T02659,Awaiting Customer Response,Customer,No,4.39,Support,Moderate
+T02674,Engineer Workload,People,Yes,26.41,Infrastructure,Major
+T02680,Awaiting Customer Response,Customer,No,0.2,Support,Minor
+T02694,Vendor Dependency,Vendor,No,0.29,Cloud,Minor
+T02706,Engineer Workload,People,Yes,8.13,Network,Moderate
+T02707,Network Outage,Technology,No,0.49,Infrastructure,Minor
+T02708,Resource Shortage,People,Yes,2.21,Cloud,Minor
+T02712,Awaiting Customer Response,Customer,No,15.44,Cybersecurity,Major
+T02716,Awaiting Customer Response,Customer,No,12.56,Network,Major
+T02726,Complex Investigation,Technology,No,1.92,Support,Minor
+T02737,Vendor Dependency,Vendor,No,7.15,Network,Moderate
+T02754,Awaiting Customer Response,Customer,No,1.85,Cybersecurity,Minor
+T02755,Awaiting Customer Response,Customer,No,2.86,Infrastructure,Minor
+T02758,Complex Investigation,Technology,No,17.74,Infrastructure,Major
+T02776,Awaiting Customer Response,Customer,No,4.76,Infrastructure,Moderate
+T02780,Network Outage,Technology,No,1.19,Support,Minor
+T02783,Complex Investigation,Technology,No,0.62,Cloud,Minor
+T02784,Awaiting Customer Response,Customer,No,4.71,Cloud,Moderate
+T02786,Awaiting Customer Response,Customer,No,79.97,Network,Major
+T02795,Third-Party Dependency,Vendor,No,12.39,Support,Major
+T02799,Engineer Workload,People,Yes,12.7,Infrastructure,Major
+T02803,Engineer Workload,People,Yes,0.49,Infrastructure,Minor
+T02819,Complex Investigation,Technology,No,2.71,Cybersecurity,Minor
+T02833,Change Approval Delay,Process,Yes,0.73,Cybersecurity,Minor
+T02836,Third-Party Dependency,Vendor,No,3.77,Infrastructure,Minor
+T02841,Complex Investigation,Technology,No,0.67,Infrastructure,Minor
+T02848,Engineer Workload,People,Yes,0.02,Support,Minor
+T02864,Awaiting Customer Response,Customer,No,35.01,Cloud,Major
+T02866,Complex Investigation,Technology,No,1.12,Cybersecurity,Minor
+T02868,Vendor Dependency,Vendor,No,52.42,Cloud,Major
+T02869,Engineer Workload,People,Yes,2.18,Support,Minor
+T02873,Change Approval Delay,Process,Yes,16.28,Infrastructure,Major
+T02877,Awaiting Customer Response,Customer,No,63.56,Cloud,Major
+T02879,Engineer Workload,People,Yes,0.78,Infrastructure,Minor
+T02885,Awaiting Customer Response,Customer,No,7.18,Infrastructure,Moderate
+T02892,Engineer Workload,People,Yes,0.56,Network,Minor
+T02897,Awaiting Customer Response,Customer,No,7.15,Cloud,Moderate
+T02898,Awaiting Customer Response,Customer,No,1.99,Cloud,Minor
+T02901,Awaiting Customer Response,Customer,No,0.48,Infrastructure,Minor
+T02919,Parts Availability,Vendor,No,4.71,Support,Moderate
+T02921,Complex Investigation,Technology,No,87.22,Network,Major
+T02924,Vendor Dependency,Vendor,No,11.65,Infrastructure,Moderate
+T02927,Third-Party Dependency,Vendor,No,0.98,Cybersecurity,Minor
+T02932,Engineer Workload,People,Yes,6.53,Cybersecurity,Moderate
+T02935,Resource Shortage,People,Yes,2.01,Network,Minor
+T02940,Network Outage,Technology,No,8.55,Support,Moderate
+T02944,Incorrect Ticket Assignment,Process,Yes,89.8,Infrastructure,Major
+T02966,Third-Party Dependency,Vendor,No,1.69,Cloud,Minor
+T02974,Awaiting Customer Response,Customer,No,11.29,Network,Moderate
+T02981,Third-Party Dependency,Vendor,No,6.16,Support,Moderate
+T02991,Awaiting Customer Response,Customer,No,1.41,Cloud,Minor
+T02992,Network Outage,Technology,No,4.06,Cybersecurity,Moderate
+T02999,Vendor Dependency,Vendor,No,0.69,Cybersecurity,Minor
+T03002,Third-Party Dependency,Vendor,No,18.02,Cloud,Major
+T03015,Awaiting Customer Response,Customer,No,39.33,Network,Major
+T03025,Vendor Dependency,Vendor,No,1.43,Cybersecurity,Minor
+T03027,Third-Party Dependency,Vendor,No,7.54,Infrastructure,Moderate
+T03034,Vendor Dependency,Vendor,No,1.69,Cloud,Minor
+T03036,Parts Availability,Vendor,No,0.29,Cloud,Minor
+T03054,Complex Investigation,Technology,No,41.21,Cybersecurity,Major
+T03056,Engineer Workload,People,Yes,3.27,Network,Minor
+T03058,Parts Availability,Vendor,No,0.28,Infrastructure,Minor
+T03064,Vendor Dependency,Vendor,No,1.25,Network,Minor
+T03089,Change Approval Delay,Process,Yes,2.8,Support,Minor
+T03090,Awaiting Customer Response,Customer,No,2.63,Support,Minor
+T03092,Resource Shortage,People,Yes,11.41,Cybersecurity,Moderate
+T03096,Third-Party Dependency,Vendor,No,1.75,Cybersecurity,Minor
+T03106,Network Outage,Technology,No,4.88,Cybersecurity,Moderate
+T03108,Engineer Workload,People,Yes,22.06,Support,Major
+T03121,Parts Availability,Vendor,No,2.59,Network,Minor
+T03123,Incorrect Ticket Assignment,Process,Yes,0.24,Network,Minor
+T03124,Incorrect Ticket Assignment,Process,Yes,1.78,Cybersecurity,Minor
+T03131,Engineer Workload,People,Yes,1.37,Infrastructure,Minor
+T03149,Resource Shortage,People,Yes,1.47,Network,Minor
+T03150,Vendor Dependency,Vendor,No,6.33,Support,Moderate
+T03155,Awaiting Customer Response,Customer,No,10.73,Cloud,Moderate
+T03158,Third-Party Dependency,Vendor,No,29.84,Cloud,Major
+T03162,Third-Party Dependency,Vendor,No,1.06,Cloud,Minor
+T03168,Complex Investigation,Technology,No,3.42,Infrastructure,Minor
+T03174,Vendor Dependency,Vendor,No,14.83,Cybersecurity,Major
+T03180,Resource Shortage,People,Yes,0.45,Support,Minor
+T03182,Complex Investigation,Technology,No,1.92,Infrastructure,Minor
+T03183,Complex Investigation,Technology,No,0.23,Support,Minor
+T03184,Awaiting Customer Response,Customer,No,4.39,Support,Moderate
+T03200,Change Approval Delay,Process,Yes,3.76,Cybersecurity,Minor
+T03212,Network Outage,Technology,No,45.45,Cloud,Major
+T03213,Change Approval Delay,Process,Yes,10.14,Cybersecurity,Moderate
+T03224,Complex Investigation,Technology,No,23.48,Infrastructure,Major
+T03235,Vendor Dependency,Vendor,No,2.63,Infrastructure,Minor
+T03238,Engineer Workload,People,Yes,0.69,Infrastructure,Minor
+T03241,Change Approval Delay,Process,Yes,2.18,Cybersecurity,Minor
+T03246,Network Outage,Technology,No,2.6,Support,Minor
+T03250,Awaiting Customer Response,Customer,No,49.91,Support,Major
+T03265,Awaiting Customer Response,Customer,No,7.66,Network,Moderate
+T03269,Engineer Workload,People,Yes,4.43,Infrastructure,Moderate
+T03271,Complex Investigation,Technology,No,93.02,Support,Major
+T03272,Third-Party Dependency,Vendor,No,35.2,Network,Major
+T03288,Awaiting Customer Response,Customer,No,6.96,Support,Moderate
+T03298,Vendor Dependency,Vendor,No,2.21,Infrastructure,Minor
+T03311,Engineer Workload,People,Yes,2.69,Cloud,Minor
+T03331,Third-Party Dependency,Vendor,No,17.24,Infrastructure,Major
+T03333,Network Outage,Technology,No,24.93,Cybersecurity,Major
+T03336,Network Outage,Technology,No,0.34,Support,Minor
+T03337,Engineer Workload,People,Yes,5.63,Support,Moderate
+T03345,Engineer Workload,People,Yes,6.53,Cybersecurity,Moderate
+T03352,Incorrect Ticket Assignment,Process,Yes,37.34,Cybersecurity,Major
+T03357,Awaiting Customer Response,Customer,No,0.1,Cloud,Minor
+T03362,Network Outage,Technology,No,13.18,Support,Major
+T03365,Complex Investigation,Technology,No,4.38,Support,Moderate
+T03387,Third-Party Dependency,Vendor,No,4.32,Cloud,Moderate
+T03390,Third-Party Dependency,Vendor,No,2.36,Network,Minor
+T03392,Vendor Dependency,Vendor,No,34.89,Cloud,Major
+T03406,Complex Investigation,Technology,No,0.51,Infrastructure,Minor
+T03411,Change Approval Delay,Process,Yes,1.28,Support,Minor
+T03416,Network Outage,Technology,No,2.94,Cybersecurity,Minor
+T03422,Incorrect Ticket Assignment,Process,Yes,0.97,Infrastructure,Minor
+T03424,Engineer Workload,People,Yes,6.78,Support,Moderate
+T03429,Awaiting Customer Response,Customer,No,1.92,Cloud,Minor
+T03430,Third-Party Dependency,Vendor,No,31.03,Infrastructure,Major
+T03437,Vendor Dependency,Vendor,No,0.78,Support,Minor
+T03438,Incorrect Ticket Assignment,Process,Yes,8.64,Network,Moderate
+T03439,Parts Availability,Vendor,No,2.55,Network,Minor
+T03445,Vendor Dependency,Vendor,No,3.98,Cybersecurity,Minor
+T03451,Resource Shortage,People,Yes,5.18,Support,Moderate
+T03452,Awaiting Customer Response,Customer,No,1.81,Network,Minor
+T03453,Parts Availability,Vendor,No,0.16,Cloud,Minor
+T03456,Vendor Dependency,Vendor,No,8.55,Support,Moderate
+T03472,Complex Investigation,Technology,No,10.86,Cloud,Moderate
+T03473,Vendor Dependency,Vendor,No,14.07,Cloud,Major
+T03477,Network Outage,Technology,No,5.9,Network,Moderate
+T03489,Vendor Dependency,Vendor,No,2.66,Support,Minor
+T03497,Vendor Dependency,Vendor,No,0.36,Infrastructure,Minor
+T03498,Network Outage,Technology,No,0.24,Network,Minor
+T03500,Engineer Workload,People,Yes,1.51,Network,Minor
+T03503,Awaiting Customer Response,Customer,No,0.43,Support,Minor
+T03507,Awaiting Customer Response,Customer,No,7.56,Support,Moderate
+T03513,Complex Investigation,Technology,No,2.06,Cloud,Minor
+T03516,Parts Availability,Vendor,No,14.57,Support,Major
+T03520,Complex Investigation,Technology,No,1.2,Cloud,Minor
+T03536,Incorrect Ticket Assignment,Process,Yes,4.27,Network,Moderate
+T03543,Awaiting Customer Response,Customer,No,6.43,Cybersecurity,Moderate
+T03551,Awaiting Customer Response,Customer,No,3.95,Infrastructure,Minor
+T03552,Resource Shortage,People,Yes,2.2,Network,Minor
+T03555,Vendor Dependency,Vendor,No,0.2,Support,Minor
+T03559,Engineer Workload,People,Yes,4.58,Infrastructure,Moderate
+T03565,Engineer Workload,People,Yes,18.92,Cybersecurity,Major
+T03573,Change Approval Delay,Process,Yes,8.45,Cybersecurity,Moderate
+T03577,Resource Shortage,People,Yes,2.87,Cloud,Minor
+T03578,Engineer Workload,People,Yes,43.22,Infrastructure,Major
+T03584,Complex Investigation,Technology,No,3.1,Cloud,Minor
+T03607,Engineer Workload,People,Yes,0.29,Network,Minor
+T03608,Parts Availability,Vendor,No,0.07,Infrastructure,Minor
+T03616,Network Outage,Technology,No,12.18,Network,Major
+T03618,Change Approval Delay,Process,Yes,2.67,Cloud,Minor
+T03619,Awaiting Customer Response,Customer,No,2.48,Infrastructure,Minor
+T03630,Change Approval Delay,Process,Yes,1.82,Cloud,Minor
+T03644,Engineer Workload,People,Yes,0.41,Infrastructure,Minor
+T03645,Incorrect Ticket Assignment,Process,Yes,27.65,Cloud,Major
+T03664,Engineer Workload,People,Yes,3.17,Cybersecurity,Minor
+T03673,Third-Party Dependency,Vendor,No,8.37,Cloud,Moderate
+T03699,Engineer Workload,People,Yes,31.01,Cybersecurity,Major
+T03709,Resource Shortage,People,Yes,32.15,Cloud,Major
+T03711,Parts Availability,Vendor,No,0.57,Infrastructure,Minor
+T03714,Incorrect Ticket Assignment,Process,Yes,3.26,Infrastructure,Minor
+T03720,Awaiting Customer Response,Customer,No,2.17,Infrastructure,Minor
+T03726,Awaiting Customer Response,Customer,No,1.27,Support,Minor
+T03728,Awaiting Customer Response,Customer,No,2.49,Network,Minor
+T03731,Awaiting Customer Response,Customer,No,0.35,Infrastructure,Minor
+T03744,Awaiting Customer Response,Customer,No,2.24,Cybersecurity,Minor
+T03746,Parts Availability,Vendor,No,0.5,Infrastructure,Minor
+T03752,Incorrect Ticket Assignment,Process,Yes,81.73,Support,Major
+T03762,Resource Shortage,People,Yes,0.12,Cybersecurity,Minor
+T03764,Network Outage,Technology,No,3.29,Support,Minor
+T03773,Engineer Workload,People,Yes,0.43,Cybersecurity,Minor
+T03775,Parts Availability,Vendor,No,3.76,Cloud,Minor
+T03776,Awaiting Customer Response,Customer,No,7.99,Network,Moderate
+T03779,Incorrect Ticket Assignment,Process,Yes,4.08,Network,Moderate
+T03785,Awaiting Customer Response,Customer,No,2.8,Support,Minor
+T03790,Awaiting Customer Response,Customer,No,10.17,Network,Moderate
+T03810,Incorrect Ticket Assignment,Process,Yes,7.29,Support,Moderate
+T03815,Awaiting Customer Response,Customer,No,18.51,Support,Major
+T03838,Awaiting Customer Response,Customer,No,25.31,Support,Major
+T03843,Awaiting Customer Response,Customer,No,4.58,Network,Moderate
+T03859,Engineer Workload,People,Yes,2.0,Support,Minor
+T03864,Incorrect Ticket Assignment,Process,Yes,11.5,Network,Moderate
+T03869,Engineer Workload,People,Yes,44.89,Support,Major
+T03874,Engineer Workload,People,Yes,0.9,Infrastructure,Minor
+T03881,Complex Investigation,Technology,No,1.09,Support,Minor
+T03896,Awaiting Customer Response,Customer,No,13.53,Cybersecurity,Major
+T03917,Complex Investigation,Technology,No,0.66,Support,Minor
+T03920,Parts Availability,Vendor,No,0.73,Cloud,Minor
+T03921,Awaiting Customer Response,Customer,No,48.51,Support,Major
+T03927,Network Outage,Technology,No,1.12,Cybersecurity,Minor
+T03937,Change Approval Delay,Process,Yes,43.75,Cybersecurity,Major
+T03950,Awaiting Customer Response,Customer,No,12.02,Network,Major
+T03951,Incorrect Ticket Assignment,Process,Yes,42.25,Infrastructure,Major
+T03966,Complex Investigation,Technology,No,2.0,Support,Minor
+T03986,Complex Investigation,Technology,No,1.12,Network,Minor
+T03990,Incorrect Ticket Assignment,Process,Yes,25.83,Infrastructure,Major
+T03999,Incorrect Ticket Assignment,Process,Yes,0.33,Support,Minor
+T04006,Engineer Workload,People,Yes,25.92,Cloud,Major
+T04008,Engineer Workload,People,Yes,0.19,Support,Minor
+T04014,Vendor Dependency,Vendor,No,38.4,Cybersecurity,Major
+T04020,Engineer Workload,People,Yes,5.02,Cybersecurity,Moderate
+T04025,Engineer Workload,People,Yes,1.97,Cloud,Minor
+T04026,Complex Investigation,Technology,No,0.24,Network,Minor
+T04030,Awaiting Customer Response,Customer,No,15.05,Infrastructure,Major
+T04035,Incorrect Ticket Assignment,Process,Yes,20.74,Support,Major
+T04036,Complex Investigation,Technology,No,7.4,Cybersecurity,Moderate
+T04037,Network Outage,Technology,No,1.2,Network,Minor
+T04046,Engineer Workload,People,Yes,0.23,Cloud,Minor
+T04048,Vendor Dependency,Vendor,No,0.64,Cybersecurity,Minor
+T04051,Awaiting Customer Response,Customer,No,28.39,Cloud,Major
+T04065,Engineer Workload,People,Yes,1.89,Support,Minor
+T04067,Vendor Dependency,Vendor,No,3.89,Infrastructure,Minor
+T04071,Incorrect Ticket Assignment,Process,Yes,3.98,Cybersecurity,Minor
+T04078,Incorrect Ticket Assignment,Process,Yes,4.98,Cybersecurity,Moderate
+T04093,Engineer Workload,People,Yes,4.09,Support,Moderate
+T04095,Awaiting Customer Response,Customer,No,3.33,Network,Minor
+T04099,Resource Shortage,People,Yes,52.78,Infrastructure,Major
+T04110,Incorrect Ticket Assignment,Process,Yes,1.54,Cybersecurity,Minor
+T04120,Resource Shortage,People,Yes,6.65,Infrastructure,Moderate
+T04121,Awaiting Customer Response,Customer,No,13.26,Cybersecurity,Major
+T04129,Network Outage,Technology,No,7.95,Infrastructure,Moderate
+T04134,Vendor Dependency,Vendor,No,4.12,Cloud,Moderate
+T04135,Parts Availability,Vendor,No,3.18,Cybersecurity,Minor
+T04152,Complex Investigation,Technology,No,1.25,Infrastructure,Minor
+T04166,Engineer Workload,People,Yes,4.29,Network,Moderate
+T04168,Awaiting Customer Response,Customer,No,81.86,Cloud,Major
+T04170,Vendor Dependency,Vendor,No,1.19,Cloud,Minor
+T04175,Vendor Dependency,Vendor,No,0.69,Network,Minor
+T04181,Complex Investigation,Technology,No,8.97,Infrastructure,Moderate
+T04189,Engineer Workload,People,Yes,1.32,Support,Minor
+T04191,Awaiting Customer Response,Customer,No,4.14,Network,Moderate
+T04198,Resource Shortage,People,Yes,161.7,Infrastructure,Major
+T04209,Engineer Workload,People,Yes,1.97,Network,Minor
+T04223,Parts Availability,Vendor,No,3.74,Network,Minor
+T04237,Vendor Dependency,Vendor,No,1.37,Cybersecurity,Minor
+T04247,Resource Shortage,People,Yes,0.46,Infrastructure,Minor
+T04251,Third-Party Dependency,Vendor,No,34.04,Support,Major
+T04262,Vendor Dependency,Vendor,No,4.45,Cybersecurity,Moderate
+T04278,Incorrect Ticket Assignment,Process,Yes,0.96,Network,Minor
+T04283,Awaiting Customer Response,Customer,No,9.14,Network,Moderate
+T04298,Awaiting Customer Response,Customer,No,2.65,Network,Minor
+T04306,Incorrect Ticket Assignment,Process,Yes,14.8,Infrastructure,Major
+T04308,Awaiting Customer Response,Customer,No,0.88,Infrastructure,Minor
+T04309,Incorrect Ticket Assignment,Process,Yes,11.12,Cybersecurity,Moderate
+T04312,Resource Shortage,People,Yes,11.09,Support,Moderate
+T04314,Awaiting Customer Response,Customer,No,2.34,Cybersecurity,Minor
+T04327,Network Outage,Technology,No,0.83,Cloud,Minor
+T04334,Awaiting Customer Response,Customer,No,2.01,Network,Minor
+T04342,Vendor Dependency,Vendor,No,3.73,Network,Minor
+T04363,Engineer Workload,People,Yes,1.35,Network,Minor
+T04393,Third-Party Dependency,Vendor,No,0.13,Cybersecurity,Minor
+T04403,Awaiting Customer Response,Customer,No,3.58,Cybersecurity,Minor
+T04407,Engineer Workload,People,Yes,12.8,Network,Major
+T04417,Third-Party Dependency,Vendor,No,41.76,Cybersecurity,Major
+T04422,Network Outage,Technology,No,2.29,Infrastructure,Minor
+T04433,Complex Investigation,Technology,No,37.58,Infrastructure,Major
+T04437,Incorrect Ticket Assignment,Process,Yes,4.49,Cybersecurity,Moderate
+T04443,Awaiting Customer Response,Customer,No,1.23,Network,Minor
+T04498,Parts Availability,Vendor,No,0.87,Cybersecurity,Minor
+T04499,Change Approval Delay,Process,Yes,1.17,Cybersecurity,Minor
+T04548,Vendor Dependency,Vendor,No,8.9,Cybersecurity,Moderate
+T04550,Vendor Dependency,Vendor,No,1.15,Cloud,Minor
+T04551,Incorrect Ticket Assignment,Process,Yes,2.62,Infrastructure,Minor
+T04554,Complex Investigation,Technology,No,3.56,Support,Minor
+T04556,Incorrect Ticket Assignment,Process,Yes,74.44,Support,Major
+T04576,Resource Shortage,People,Yes,1.3,Cloud,Minor
+T04578,Engineer Workload,People,Yes,12.79,Cybersecurity,Major
+T04589,Engineer Workload,People,Yes,2.09,Cloud,Minor
+T04593,Incorrect Ticket Assignment,Process,Yes,0.14,Cloud,Minor
+T04596,Awaiting Customer Response,Customer,No,2.4,Network,Minor
+T04598,Vendor Dependency,Vendor,No,2.37,Infrastructure,Minor
+T04599,Resource Shortage,People,Yes,39.08,Support,Major
+T04603,Vendor Dependency,Vendor,No,4.83,Cybersecurity,Moderate
+T04605,Awaiting Customer Response,Customer,No,1.02,Support,Minor
+T04606,Engineer Workload,People,Yes,0.23,Support,Minor
+T04611,Vendor Dependency,Vendor,No,0.13,Infrastructure,Minor
+T04622,Awaiting Customer Response,Customer,No,1.08,Support,Minor
+T04631,Resource Shortage,People,Yes,0.57,Support,Minor
+T04633,Awaiting Customer Response,Customer,No,24.36,Cloud,Major
+T04638,Awaiting Customer Response,Customer,No,13.92,Infrastructure,Major
+T04640,Third-Party Dependency,Vendor,No,4.85,Network,Moderate
+T04646,Resource Shortage,People,Yes,78.71,Cybersecurity,Major
+T04654,Complex Investigation,Technology,No,11.03,Support,Moderate
+T04659,Incorrect Ticket Assignment,Process,Yes,7.25,Cybersecurity,Moderate
+T04672,Complex Investigation,Technology,No,0.51,Network,Minor
+T04680,Complex Investigation,Technology,No,2.73,Cybersecurity,Minor
+T04693,Vendor Dependency,Vendor,No,0.62,Network,Minor
+T04696,Engineer Workload,People,Yes,2.35,Cloud,Minor
+T04697,Engineer Workload,People,Yes,4.2,Support,Moderate
+T04699,Resource Shortage,People,Yes,1.32,Network,Minor
+T04711,Change Approval Delay,Process,Yes,0.38,Cybersecurity,Minor
+T04712,Network Outage,Technology,No,53.04,Support,Major
+T04714,Third-Party Dependency,Vendor,No,0.19,Cloud,Minor
+T04715,Awaiting Customer Response,Customer,No,13.55,Support,Major
+T04730,Complex Investigation,Technology,No,14.83,Network,Major
+T04734,Change Approval Delay,Process,Yes,3.24,Cloud,Minor
+T04740,Incorrect Ticket Assignment,Process,Yes,1.92,Cybersecurity,Minor
+T04741,Awaiting Customer Response,Customer,No,3.34,Cloud,Minor
+T04744,Complex Investigation,Technology,No,0.95,Cloud,Minor
+T04745,Vendor Dependency,Vendor,No,0.5,Infrastructure,Minor
+T04748,Network Outage,Technology,No,3.3,Cloud,Minor
+T04749,Awaiting Customer Response,Customer,No,2.07,Cloud,Minor
+T04752,Complex Investigation,Technology,No,2.89,Support,Minor
+T04775,Incorrect Ticket Assignment,Process,Yes,1.04,Cybersecurity,Minor
+T04777,Awaiting Customer Response,Customer,No,2.96,Support,Minor
+T04784,Awaiting Customer Response,Customer,No,2.63,Support,Minor
+T04788,Complex Investigation,Technology,No,17.85,Network,Major
+T04790,Parts Availability,Vendor,No,0.63,Support,Minor
+T04795,Vendor Dependency,Vendor,No,0.51,Infrastructure,Minor
+T04800,Resource Shortage,People,Yes,49.27,Infrastructure,Major
+T04803,Network Outage,Technology,No,12.82,Network,Major
+T04809,Engineer Workload,People,Yes,1.45,Cybersecurity,Minor
+T04810,Complex Investigation,Technology,No,77.71,Cybersecurity,Major
+T04820,Engineer Workload,People,Yes,0.62,Support,Minor
+T04822,Engineer Workload,People,Yes,18.73,Support,Major
+T04828,Engineer Workload,People,Yes,3.68,Support,Minor
+T04834,Resource Shortage,People,Yes,32.14,Cybersecurity,Major
+T04836,Complex Investigation,Technology,No,1.92,Cloud,Minor
+T04837,Engineer Workload,People,Yes,1.65,Infrastructure,Minor
+T04839,Incorrect Ticket Assignment,Process,Yes,10.43,Cloud,Moderate
+T04855,Network Outage,Technology,No,26.16,Cloud,Major
+T04866,Engineer Workload,People,Yes,1.97,Cybersecurity,Minor
+T04877,Vendor Dependency,Vendor,No,32.13,Cloud,Major
+T04885,Change Approval Delay,Process,Yes,0.37,Network,Minor
+T04911,Parts Availability,Vendor,No,2.74,Support,Minor
+T04922,Awaiting Customer Response,Customer,No,68.88,Network,Major
+T04934,Change Approval Delay,Process,Yes,3.23,Infrastructure,Minor
+T04937,Parts Availability,Vendor,No,0.04,Support,Minor
+T04950,Resource Shortage,People,Yes,1.65,Cloud,Minor
+T04959,Awaiting Customer Response,Customer,No,0.24,Infrastructure,Minor
+T04961,Complex Investigation,Technology,No,0.1,Support,Minor
+T04969,Parts Availability,Vendor,No,1.22,Cloud,Minor
+T04973,Vendor Dependency,Vendor,No,15.56,Network,Major
+T04974,Network Outage,Technology,No,3.73,Support,Minor
+T04979,Complex Investigation,Technology,No,0.43,Cloud,Minor
+T04987,Awaiting Customer Response,Customer,No,1.34,Network,Minor
+T04997,Resource Shortage,People,Yes,13.65,Infrastructure,Major
+T05000,Incorrect Ticket Assignment,Process,Yes,3.62,Infrastructure,Minor
+T05001,Complex Investigation,Technology,No,0.25,Infrastructure,Minor
+T05009,Awaiting Customer Response,Customer,No,3.86,Infrastructure,Minor
+T05012,Vendor Dependency,Vendor,No,0.57,Cybersecurity,Minor
+T05016,Complex Investigation,Technology,No,7.0,Support,Moderate
+T05017,Network Outage,Technology,No,1.52,Support,Minor
+T05018,Resource Shortage,People,Yes,0.48,Cybersecurity,Minor
+T05021,Network Outage,Technology,No,18.04,Cloud,Major
+T05024,Awaiting Customer Response,Customer,No,13.28,Cloud,Major
+T05047,Network Outage,Technology,No,3.96,Infrastructure,Minor
+T05052,Awaiting Customer Response,Customer,No,0.55,Network,Minor
+T05058,Engineer Workload,People,Yes,3.04,Cloud,Minor
+T05063,Complex Investigation,Technology,No,3.44,Network,Minor
+T05078,Awaiting Customer Response,Customer,No,62.42,Support,Major
+T05094,Incorrect Ticket Assignment,Process,Yes,3.52,Network,Minor
+T05125,Complex Investigation,Technology,No,6.03,Support,Moderate
+T05134,Complex Investigation,Technology,No,34.18,Cybersecurity,Major
+T05135,Parts Availability,Vendor,No,10.16,Cybersecurity,Moderate
+T05136,Complex Investigation,Technology,No,2.05,Infrastructure,Minor
+T05149,Vendor Dependency,Vendor,No,3.25,Cloud,Minor
+T05153,Incorrect Ticket Assignment,Process,Yes,6.79,Infrastructure,Moderate
+T05156,Resource Shortage,People,Yes,0.43,Support,Minor
+T05158,Incorrect Ticket Assignment,Process,Yes,58.41,Infrastructure,Major
+T05161,Change Approval Delay,Process,Yes,1.33,Network,Minor
+T05171,Vendor Dependency,Vendor,No,0.97,Support,Minor
+T05178,Engineer Workload,People,Yes,2.27,Cybersecurity,Minor
+T05183,Engineer Workload,People,Yes,6.27,Cloud,Moderate
+T05187,Change Approval Delay,Process,Yes,0.82,Support,Minor
+T05205,Awaiting Customer Response,Customer,No,58.5,Support,Major
+T05212,Vendor Dependency,Vendor,No,12.15,Network,Major
+T05225,Engineer Workload,People,Yes,3.22,Cloud,Minor
+T05233,Vendor Dependency,Vendor,No,3.22,Cybersecurity,Minor
+T05244,Awaiting Customer Response,Customer,No,6.53,Support,Moderate
+T05251,Network Outage,Technology,No,1.56,Support,Minor
+T05266,Change Approval Delay,Process,Yes,0.13,Network,Minor
+T05267,Vendor Dependency,Vendor,No,4.22,Infrastructure,Moderate
+T05268,Complex Investigation,Technology,No,39.61,Cybersecurity,Major
+T05279,Change Approval Delay,Process,Yes,4.34,Cloud,Moderate
+T05298,Complex Investigation,Technology,No,0.37,Support,Minor
+T05301,Awaiting Customer Response,Customer,No,3.59,Support,Minor
+T05302,Vendor Dependency,Vendor,No,3.38,Cybersecurity,Minor
+T05308,Vendor Dependency,Vendor,No,0.14,Infrastructure,Minor
+T05311,Engineer Workload,People,Yes,23.39,Support,Major
+T05313,Complex Investigation,Technology,No,2.5,Cybersecurity,Minor
+T05320,Change Approval Delay,Process,Yes,2.76,Network,Minor
+T05332,Change Approval Delay,Process,Yes,18.92,Infrastructure,Major
+T05342,Engineer Workload,People,Yes,3.26,Cloud,Minor
+T05343,Awaiting Customer Response,Customer,No,0.88,Support,Minor
+T05350,Third-Party Dependency,Vendor,No,0.53,Cybersecurity,Minor
+T05370,Network Outage,Technology,No,0.22,Network,Minor
+T05376,Awaiting Customer Response,Customer,No,1.8,Cloud,Minor
+T05378,Change Approval Delay,Process,Yes,6.07,Cybersecurity,Moderate
+T05385,Network Outage,Technology,No,4.24,Cybersecurity,Moderate
+T05391,Engineer Workload,People,Yes,0.25,Cloud,Minor
+T05396,Vendor Dependency,Vendor,No,9.7,Network,Moderate
+T05398,Engineer Workload,People,Yes,9.69,Network,Moderate
+T05400,Awaiting Customer Response,Customer,No,3.19,Infrastructure,Minor
+T05402,Resource Shortage,People,Yes,50.89,Support,Major
+T05404,Complex Investigation,Technology,No,1.78,Cloud,Minor
+T05408,Awaiting Customer Response,Customer,No,5.41,Cloud,Moderate
+T05421,Resource Shortage,People,Yes,1.34,Cloud,Minor
+T05424,Engineer Workload,People,Yes,0.54,Network,Minor
+T05429,Vendor Dependency,Vendor,No,2.61,Support,Minor
+T05430,Change Approval Delay,Process,Yes,0.92,Infrastructure,Minor
+T05434,Resource Shortage,People,Yes,0.1,Cybersecurity,Minor
+T05442,Resource Shortage,People,Yes,5.9,Cybersecurity,Moderate
+T05447,Complex Investigation,Technology,No,28.39,Cloud,Major
+T05454,Engineer Workload,People,Yes,9.32,Support,Moderate
+T05460,Incorrect Ticket Assignment,Process,Yes,4.12,Network,Moderate
+T05462,Engineer Workload,People,Yes,3.4,Support,Minor
+T05478,Awaiting Customer Response,Customer,No,9.45,Support,Moderate
+T05482,Awaiting Customer Response,Customer,No,28.94,Network,Major
+T05493,Engineer Workload,People,Yes,2.58,Cloud,Minor
+T05506,Engineer Workload,People,Yes,4.16,Support,Moderate
+T05512,Change Approval Delay,Process,Yes,1.13,Cybersecurity,Minor
+T05517,Engineer Workload,People,Yes,2.03,Network,Minor
+T05535,Vendor Dependency,Vendor,No,4.14,Infrastructure,Moderate
+T05549,Parts Availability,Vendor,No,0.65,Cloud,Minor
+T05553,Awaiting Customer Response,Customer,No,0.13,Network,Minor
+T05564,Parts Availability,Vendor,No,2.05,Infrastructure,Minor
+T05569,Awaiting Customer Response,Customer,No,22.57,Infrastructure,Major
+T05576,Third-Party Dependency,Vendor,No,3.58,Support,Minor
+T05588,Awaiting Customer Response,Customer,No,9.98,Support,Moderate
+T05610,Engineer Workload,People,Yes,0.18,Support,Minor
+T05616,Awaiting Customer Response,Customer,No,0.58,Network,Minor
+T05635,Third-Party Dependency,Vendor,No,11.61,Network,Moderate
+T05641,Engineer Workload,People,Yes,1.36,Cloud,Minor
+T05646,Vendor Dependency,Vendor,No,0.61,Support,Minor
+T05656,Awaiting Customer Response,Customer,No,1.83,Infrastructure,Minor
+T05663,Complex Investigation,Technology,No,4.91,Cybersecurity,Moderate
+T05669,Incorrect Ticket Assignment,Process,Yes,4.36,Cloud,Moderate
+T05680,Network Outage,Technology,No,5.73,Network,Moderate
+T05681,Incorrect Ticket Assignment,Process,Yes,8.69,Cloud,Moderate
+T05683,Incorrect Ticket Assignment,Process,Yes,4.91,Cloud,Moderate
+T05686,Awaiting Customer Response,Customer,No,0.18,Cloud,Minor
+T05696,Engineer Workload,People,Yes,0.6,Cloud,Minor
+T05705,Vendor Dependency,Vendor,No,30.84,Cybersecurity,Major
+T05712,Awaiting Customer Response,Customer,No,44.67,Support,Major
+T05720,Complex Investigation,Technology,No,13.19,Infrastructure,Major
+T05724,Engineer Workload,People,Yes,15.62,Cloud,Major
+T05742,Vendor Dependency,Vendor,No,3.65,Cloud,Minor
+T05747,Engineer Workload,People,Yes,3.35,Cloud,Minor
+T05751,Engineer Workload,People,Yes,3.6,Support,Minor
+T05752,Vendor Dependency,Vendor,No,33.35,Network,Major
+T05753,Awaiting Customer Response,Customer,No,2.3,Network,Minor
+T05756,Incorrect Ticket Assignment,Process,Yes,0.06,Cybersecurity,Minor
+T05757,Network Outage,Technology,No,2.24,Network,Minor
+T05761,Change Approval Delay,Process,Yes,6.63,Cloud,Moderate
+T05769,Engineer Workload,People,Yes,6.17,Cloud,Moderate
+T05774,Incorrect Ticket Assignment,Process,Yes,0.19,Cloud,Minor
+T05780,Parts Availability,Vendor,No,76.73,Cybersecurity,Major
+T05791,Engineer Workload,People,Yes,29.63,Cloud,Major
+T05797,Awaiting Customer Response,Customer,No,2.87,Network,Minor
+T05798,Awaiting Customer Response,Customer,No,22.67,Support,Major
+T05799,Complex Investigation,Technology,No,2.57,Support,Minor
+T05814,Parts Availability,Vendor,No,3.39,Infrastructure,Minor
+T05816,Awaiting Customer Response,Customer,No,2.04,Network,Minor
+T05832,Incorrect Ticket Assignment,Process,Yes,4.06,Cloud,Moderate
+T05849,Incorrect Ticket Assignment,Process,Yes,1.66,Support,Minor
+T05859,Parts Availability,Vendor,No,7.49,Network,Moderate
+T05860,Awaiting Customer Response,Customer,No,0.71,Support,Minor
+T05861,Awaiting Customer Response,Customer,No,0.07,Cloud,Minor
+T05864,Complex Investigation,Technology,No,5.46,Support,Moderate
+T05879,Awaiting Customer Response,Customer,No,22.69,Infrastructure,Major
+T05886,Parts Availability,Vendor,No,1.13,Infrastructure,Minor
+T05888,Incorrect Ticket Assignment,Process,Yes,2.37,Support,Minor
+T05892,Awaiting Customer Response,Customer,No,9.8,Network,Moderate
+T05904,Incorrect Ticket Assignment,Process,Yes,10.9,Network,Moderate
+T05906,Complex Investigation,Technology,No,19.42,Network,Major
+T05927,Network Outage,Technology,No,26.09,Support,Major
+T05929,Network Outage,Technology,No,3.46,Network,Minor
+T05935,Engineer Workload,People,Yes,0.77,Cloud,Minor
+T05936,Parts Availability,Vendor,No,3.5,Infrastructure,Minor
+T05938,Incorrect Ticket Assignment,Process,Yes,4.99,Cloud,Moderate
+T05940,Resource Shortage,People,Yes,1.73,Network,Minor
+T05941,Network Outage,Technology,No,3.29,Cloud,Minor
+T05943,Awaiting Customer Response,Customer,No,2.04,Network,Minor
+T05963,Awaiting Customer Response,Customer,No,3.39,Support,Minor
+T05969,Incorrect Ticket Assignment,Process,Yes,4.65,Cloud,Moderate
+T05971,Awaiting Customer Response,Customer,No,28.71,Support,Major
+T05975,Incorrect Ticket Assignment,Process,Yes,38.32,Support,Major
+T05978,Vendor Dependency,Vendor,No,51.22,Cybersecurity,Major
+T05989,Engineer Workload,People,Yes,0.37,Network,Minor
+T06005,Network Outage,Technology,No,13.19,Infrastructure,Major
+T06007,Complex Investigation,Technology,No,1.53,Network,Minor
+T06008,Resource Shortage,People,Yes,0.87,Infrastructure,Minor
+T06012,Incorrect Ticket Assignment,Process,Yes,21.0,Network,Major
+T06018,Engineer Workload,People,Yes,12.53,Support,Major
+T06023,Vendor Dependency,Vendor,No,1.24,Cloud,Minor
+T06027,Incorrect Ticket Assignment,Process,Yes,2.45,Cloud,Minor
+T06034,Parts Availability,Vendor,No,20.07,Cybersecurity,Major
+T06039,Engineer Workload,People,Yes,52.98,Infrastructure,Major
+T06046,Vendor Dependency,Vendor,No,2.17,Infrastructure,Minor
+T06054,Engineer Workload,People,Yes,0.11,Infrastructure,Minor
+T06067,Resource Shortage,People,Yes,3.72,Support,Minor
+T06078,Change Approval Delay,Process,Yes,2.74,Infrastructure,Minor
+T06084,Complex Investigation,Technology,No,3.26,Cloud,Minor
+T06090,Awaiting Customer Response,Customer,No,0.26,Support,Minor
+T06099,Network Outage,Technology,No,28.56,Network,Major
+T06100,Engineer Workload,People,Yes,19.32,Infrastructure,Major
+T06111,Network Outage,Technology,No,0.05,Infrastructure,Minor
+T06113,Complex Investigation,Technology,No,5.72,Network,Moderate
+T06115,Engineer Workload,People,Yes,1.89,Infrastructure,Minor
+T06116,Awaiting Customer Response,Customer,No,1.37,Network,Minor
+T06119,Incorrect Ticket Assignment,Process,Yes,1.03,Support,Minor
+T06120,Vendor Dependency,Vendor,No,1.32,Cloud,Minor
+T06131,Parts Availability,Vendor,No,28.26,Network,Major
+T06138,Incorrect Ticket Assignment,Process,Yes,25.33,Cybersecurity,Major
+T06150,Awaiting Customer Response,Customer,No,5.35,Network,Moderate
+T06155,Network Outage,Technology,No,4.0,Infrastructure,Minor
+T06157,Third-Party Dependency,Vendor,No,0.19,Support,Minor
+T06168,Vendor Dependency,Vendor,No,12.51,Support,Major
+T06181,Awaiting Customer Response,Customer,No,5.89,Network,Moderate
+T06183,Incorrect Ticket Assignment,Process,Yes,2.78,Cloud,Minor
+T06188,Awaiting Customer Response,Customer,No,1.05,Cybersecurity,Minor
+T06198,Change Approval Delay,Process,Yes,2.49,Support,Minor
+T06206,Awaiting Customer Response,Customer,No,6.21,Infrastructure,Moderate
+T06211,Vendor Dependency,Vendor,No,2.41,Infrastructure,Minor
+T06224,Incorrect Ticket Assignment,Process,Yes,4.69,Cloud,Moderate
+T06233,Vendor Dependency,Vendor,No,7.34,Support,Moderate
+T06258,Parts Availability,Vendor,No,2.28,Network,Minor
+T06263,Network Outage,Technology,No,0.02,Infrastructure,Minor
+T06271,Incorrect Ticket Assignment,Process,Yes,0.52,Cloud,Minor
+T06272,Awaiting Customer Response,Customer,No,1.92,Support,Minor
+T06292,Awaiting Customer Response,Customer,No,1.52,Support,Minor
+T06295,Change Approval Delay,Process,Yes,22.5,Support,Major
+T06296,Network Outage,Technology,No,14.91,Support,Major
+T06330,Vendor Dependency,Vendor,No,0.55,Support,Minor
+T06334,Vendor Dependency,Vendor,No,0.49,Infrastructure,Minor
+T06338,Parts Availability,Vendor,No,2.85,Cloud,Minor
+T06341,Awaiting Customer Response,Customer,No,36.52,Support,Major
+T06349,Change Approval Delay,Process,Yes,0.16,Cybersecurity,Minor
+T06358,Engineer Workload,People,Yes,3.47,Cybersecurity,Minor
+T06379,Engineer Workload,People,Yes,0.29,Cloud,Minor
+T06403,Engineer Workload,People,Yes,31.92,Network,Major
+T06408,Awaiting Customer Response,Customer,No,0.18,Network,Minor
+T06413,Awaiting Customer Response,Customer,No,5.45,Network,Moderate
+T06416,Complex Investigation,Technology,No,25.45,Cybersecurity,Major
+T06422,Awaiting Customer Response,Customer,No,1.26,Network,Minor
+T06434,Vendor Dependency,Vendor,No,4.9,Infrastructure,Moderate
+T06458,Incorrect Ticket Assignment,Process,Yes,2.68,Support,Minor
+T06466,Engineer Workload,People,Yes,0.69,Cybersecurity,Minor
+T06470,Resource Shortage,People,Yes,16.4,Cloud,Major
+T06475,Resource Shortage,People,Yes,47.71,Cloud,Major
+T06481,Complex Investigation,Technology,No,3.37,Support,Minor
+T06491,Resource Shortage,People,Yes,2.63,Cybersecurity,Minor
+T06502,Vendor Dependency,Vendor,No,2.93,Network,Minor
+T06513,Engineer Workload,People,Yes,4.54,Network,Moderate
+T06530,Parts Availability,Vendor,No,3.49,Infrastructure,Minor
+T06535,Change Approval Delay,Process,Yes,6.89,Infrastructure,Moderate
+T06540,Complex Investigation,Technology,No,1.86,Network,Minor
+T06543,Incorrect Ticket Assignment,Process,Yes,3.5,Cloud,Minor
+T06547,Awaiting Customer Response,Customer,No,48.4,Cloud,Major
+T06551,Incorrect Ticket Assignment,Process,Yes,2.07,Infrastructure,Minor
+T06556,Vendor Dependency,Vendor,No,44.34,Support,Major
+T06558,Awaiting Customer Response,Customer,No,3.35,Network,Minor
+T06568,Engineer Workload,People,Yes,4.62,Infrastructure,Moderate
+T06570,Vendor Dependency,Vendor,No,1.85,Infrastructure,Minor
+T06576,Resource Shortage,People,Yes,6.71,Network,Moderate
+T06578,Complex Investigation,Technology,No,1.11,Network,Minor
+T06579,Awaiting Customer Response,Customer,No,34.35,Cloud,Major
+T06584,Awaiting Customer Response,Customer,No,3.24,Support,Minor
+T06606,Complex Investigation,Technology,No,3.23,Support,Minor
+T06614,Engineer Workload,People,Yes,3.06,Network,Minor
+T06618,Complex Investigation,Technology,No,31.67,Cybersecurity,Major
+T06626,Engineer Workload,People,Yes,2.62,Infrastructure,Minor
+T06632,Incorrect Ticket Assignment,Process,Yes,10.81,Infrastructure,Moderate
+T06640,Complex Investigation,Technology,No,0.16,Network,Minor
+T06648,Complex Investigation,Technology,No,20.42,Cybersecurity,Major
+T06666,Complex Investigation,Technology,No,0.75,Cloud,Minor
+T06669,Incorrect Ticket Assignment,Process,Yes,2.37,Network,Minor
+T06679,Vendor Dependency,Vendor,No,3.11,Network,Minor
+T06687,Engineer Workload,People,Yes,9.36,Infrastructure,Moderate
+T06691,Awaiting Customer Response,Customer,No,1.11,Network,Minor
+T06708,Change Approval Delay,Process,Yes,0.64,Network,Minor
+T06712,Awaiting Customer Response,Customer,No,7.05,Network,Moderate
+T06714,Third-Party Dependency,Vendor,No,1.34,Infrastructure,Minor
+T06718,Engineer Workload,People,Yes,2.39,Cloud,Minor
+T06720,Incorrect Ticket Assignment,Process,Yes,72.58,Cloud,Major
+T06721,Vendor Dependency,Vendor,No,0.4,Network,Minor
+T06722,Network Outage,Technology,No,1.41,Infrastructure,Minor
+T06730,Complex Investigation,Technology,No,19.0,Cloud,Major
+T06731,Complex Investigation,Technology,No,2.29,Cloud,Minor
+T06736,Parts Availability,Vendor,No,1.11,Cloud,Minor
+T06741,Complex Investigation,Technology,No,4.07,Infrastructure,Moderate
+T06749,Network Outage,Technology,No,3.0,Infrastructure,Minor
+T06753,Incorrect Ticket Assignment,Process,Yes,9.44,Network,Moderate
+T06756,Engineer Workload,People,Yes,12.92,Support,Major
+T06761,Incorrect Ticket Assignment,Process,Yes,4.16,Cloud,Moderate
+T06764,Third-Party Dependency,Vendor,No,24.37,Support,Major
+T06768,Change Approval Delay,Process,Yes,1.27,Infrastructure,Minor
+T06770,Awaiting Customer Response,Customer,No,8.48,Infrastructure,Moderate
+T06781,Complex Investigation,Technology,No,6.58,Infrastructure,Moderate
+T06785,Change Approval Delay,Process,Yes,1.64,Support,Minor
+T06806,Incorrect Ticket Assignment,Process,Yes,0.52,Infrastructure,Minor
+T06807,Vendor Dependency,Vendor,No,0.1,Network,Minor
+T06823,Change Approval Delay,Process,Yes,9.64,Infrastructure,Moderate
+T06827,Awaiting Customer Response,Customer,No,1.15,Cybersecurity,Minor
+T06833,Complex Investigation,Technology,No,5.43,Support,Moderate
+T06834,Resource Shortage,People,Yes,12.3,Cybersecurity,Major
+T06842,Change Approval Delay,Process,Yes,1.01,Infrastructure,Minor
+T06845,Third-Party Dependency,Vendor,No,6.32,Network,Moderate
+T06861,Change Approval Delay,Process,Yes,7.99,Cloud,Moderate
+T06862,Engineer Workload,People,Yes,4.06,Infrastructure,Moderate
+T06865,Network Outage,Technology,No,2.15,Network,Minor
+T06870,Network Outage,Technology,No,8.02,Support,Moderate
+T06874,Resource Shortage,People,Yes,4.19,Cybersecurity,Moderate
+T06879,Network Outage,Technology,No,8.48,Cybersecurity,Moderate
+T06883,Awaiting Customer Response,Customer,No,0.01,Cybersecurity,Minor
+T06886,Vendor Dependency,Vendor,No,11.42,Support,Moderate
+T06892,Incorrect Ticket Assignment,Process,Yes,1.7,Network,Minor
+T06904,Awaiting Customer Response,Customer,No,1.61,Support,Minor
+T06920,Awaiting Customer Response,Customer,No,0.75,Cybersecurity,Minor
+T06922,Complex Investigation,Technology,No,12.4,Infrastructure,Major
+T06929,Resource Shortage,People,Yes,4.81,Cloud,Moderate
+T06931,Complex Investigation,Technology,No,62.46,Support,Major
+T06937,Awaiting Customer Response,Customer,No,2.98,Support,Minor
+T06942,Resource Shortage,People,Yes,1.15,Network,Minor
+T06953,Vendor Dependency,Vendor,No,3.38,Network,Minor
+T06965,Complex Investigation,Technology,No,3.93,Support,Minor
+T06968,Resource Shortage,People,Yes,5.88,Cybersecurity,Moderate
+T06969,Parts Availability,Vendor,No,2.79,Cloud,Minor
+T06979,Network Outage,Technology,No,0.52,Network,Minor
+T06986,Vendor Dependency,Vendor,No,2.41,Cybersecurity,Minor
+T06988,Incorrect Ticket Assignment,Process,Yes,11.35,Infrastructure,Moderate
+T06990,Awaiting Customer Response,Customer,No,0.4,Network,Minor
+T06994,Network Outage,Technology,No,1.54,Cybersecurity,Minor
+T07008,Awaiting Customer Response,Customer,No,74.33,Cybersecurity,Major
+T07010,Network Outage,Technology,No,43.97,Cloud,Major
+T07027,Vendor Dependency,Vendor,No,0.3,Cloud,Minor
+T07030,Change Approval Delay,Process,Yes,34.76,Infrastructure,Major
+T07034,Complex Investigation,Technology,No,111.7,Cybersecurity,Major
+T07049,Third-Party Dependency,Vendor,No,45.84,Cybersecurity,Major
+T07055,Resource Shortage,People,Yes,0.93,Cloud,Minor
+T07062,Complex Investigation,Technology,No,4.61,Network,Moderate
+T07070,Engineer Workload,People,Yes,0.04,Network,Minor
+T07098,Engineer Workload,People,Yes,13.07,Support,Major
+T07100,Parts Availability,Vendor,No,2.32,Cloud,Minor
+T07108,Network Outage,Technology,No,0.41,Support,Minor
+T07142,Third-Party Dependency,Vendor,No,3.52,Cloud,Minor
+T07163,Complex Investigation,Technology,No,37.32,Infrastructure,Major
+T07166,Engineer Workload,People,Yes,2.06,Cybersecurity,Minor
+T07173,Engineer Workload,People,Yes,1.26,Infrastructure,Minor
+T07178,Complex Investigation,Technology,No,25.24,Cloud,Major
+T07182,Incorrect Ticket Assignment,Process,Yes,55.69,Cybersecurity,Major
+T07183,Awaiting Customer Response,Customer,No,0.22,Network,Minor
+T07187,Resource Shortage,People,Yes,6.35,Network,Moderate
+T07194,Resource Shortage,People,Yes,2.05,Support,Minor
+T07201,Resource Shortage,People,Yes,0.5,Cloud,Minor
+T07203,Incorrect Ticket Assignment,Process,Yes,2.2,Cloud,Minor
+T07204,Awaiting Customer Response,Customer,No,23.92,Network,Major
+T07208,Awaiting Customer Response,Customer,No,0.18,Infrastructure,Minor
+T07211,Third-Party Dependency,Vendor,No,12.91,Cybersecurity,Major
+T07213,Engineer Workload,People,Yes,0.72,Infrastructure,Minor
+T07227,Engineer Workload,People,Yes,64.6,Infrastructure,Major
+T07228,Parts Availability,Vendor,No,2.58,Network,Minor
+T07233,Incorrect Ticket Assignment,Process,Yes,1.07,Network,Minor
+T07235,Change Approval Delay,Process,Yes,1.85,Network,Minor
+T07239,Complex Investigation,Technology,No,39.66,Support,Major
+T07241,Awaiting Customer Response,Customer,No,5.07,Infrastructure,Moderate
+T07247,Engineer Workload,People,Yes,6.39,Cloud,Moderate
+T07249,Network Outage,Technology,No,0.11,Cybersecurity,Minor
+T07250,Change Approval Delay,Process,Yes,0.22,Support,Minor
+T07255,Engineer Workload,People,Yes,0.3,Cloud,Minor
+T07264,Vendor Dependency,Vendor,No,0.13,Infrastructure,Minor
+T07275,Awaiting Customer Response,Customer,No,1.88,Network,Minor
+T07281,Third-Party Dependency,Vendor,No,1.23,Infrastructure,Minor
+T07282,Incorrect Ticket Assignment,Process,Yes,4.28,Cybersecurity,Moderate
+T07283,Change Approval Delay,Process,Yes,0.35,Support,Minor
+T07289,Parts Availability,Vendor,No,0.07,Support,Minor
+T07291,Vendor Dependency,Vendor,No,0.98,Cybersecurity,Minor
+T07294,Engineer Workload,People,Yes,0.91,Cloud,Minor
+T07298,Incorrect Ticket Assignment,Process,Yes,2.95,Cloud,Minor
+T07300,Awaiting Customer Response,Customer,No,1.19,Support,Minor
+T07311,Incorrect Ticket Assignment,Process,Yes,3.19,Support,Minor
+T07329,Incorrect Ticket Assignment,Process,Yes,2.12,Network,Minor
+T07333,Complex Investigation,Technology,No,1.34,Cloud,Minor
+T07340,Resource Shortage,People,Yes,2.28,Cybersecurity,Minor
+T07344,Awaiting Customer Response,Customer,No,2.75,Cloud,Minor
+T07345,Third-Party Dependency,Vendor,No,0.13,Network,Minor
+T07351,Network Outage,Technology,No,0.04,Support,Minor
+T07353,Change Approval Delay,Process,Yes,1.11,Support,Minor
+T07367,Third-Party Dependency,Vendor,No,3.75,Network,Minor
+T07371,Awaiting Customer Response,Customer,No,2.15,Cybersecurity,Minor
+T07373,Engineer Workload,People,Yes,7.91,Support,Moderate
+T07377,Complex Investigation,Technology,No,6.67,Infrastructure,Moderate
+T07382,Complex Investigation,Technology,No,1.31,Support,Minor
+T07385,Awaiting Customer Response,Customer,No,18.87,Infrastructure,Major
+T07391,Complex Investigation,Technology,No,6.95,Network,Moderate
+T07418,Incorrect Ticket Assignment,Process,Yes,6.42,Network,Moderate
+T07425,Incorrect Ticket Assignment,Process,Yes,2.95,Support,Minor
+T07427,Vendor Dependency,Vendor,No,0.2,Cloud,Minor
+T07429,Vendor Dependency,Vendor,No,29.22,Infrastructure,Major
+T07432,Vendor Dependency,Vendor,No,4.45,Cybersecurity,Moderate
+T07434,Awaiting Customer Response,Customer,No,5.08,Support,Moderate
+T07445,Network Outage,Technology,No,8.35,Cybersecurity,Moderate
+T07446,Incorrect Ticket Assignment,Process,Yes,0.17,Support,Minor
+T07456,Awaiting Customer Response,Customer,No,27.59,Cloud,Major
+T07464,Network Outage,Technology,No,3.98,Cloud,Minor
+T07466,Third-Party Dependency,Vendor,No,1.75,Cloud,Minor
+T07470,Network Outage,Technology,No,2.24,Cloud,Minor
+T07482,Complex Investigation,Technology,No,44.37,Network,Major
+T07484,Parts Availability,Vendor,No,2.1,Network,Minor
+T07486,Vendor Dependency,Vendor,No,13.14,Infrastructure,Major
+T07487,Awaiting Customer Response,Customer,No,4.98,Cybersecurity,Moderate
+T07495,Engineer Workload,People,Yes,1.62,Support,Minor
+T07505,Engineer Workload,People,Yes,1.54,Support,Minor
+T07510,Incorrect Ticket Assignment,Process,Yes,3.76,Network,Minor
+T07512,Complex Investigation,Technology,No,1.63,Support,Minor
+T07516,Engineer Workload,People,Yes,6.2,Network,Moderate
+T07524,Awaiting Customer Response,Customer,No,9.18,Infrastructure,Moderate
+T07535,Incorrect Ticket Assignment,Process,Yes,13.97,Cybersecurity,Major
+T07539,Complex Investigation,Technology,No,0.47,Infrastructure,Minor
+T07541,Awaiting Customer Response,Customer,No,0.42,Cloud,Minor
+T07546,Network Outage,Technology,No,1.77,Cloud,Minor
+T07549,Engineer Workload,People,Yes,2.36,Cloud,Minor
+T07551,Engineer Workload,People,Yes,8.23,Infrastructure,Moderate
+T07553,Vendor Dependency,Vendor,No,7.53,Support,Moderate
+T07562,Network Outage,Technology,No,47.77,Cybersecurity,Major
+T07565,Resource Shortage,People,Yes,0.52,Cloud,Minor
+T07598,Parts Availability,Vendor,No,3.14,Cloud,Minor
+T07602,Vendor Dependency,Vendor,No,0.41,Cloud,Minor
+T07609,Incorrect Ticket Assignment,Process,Yes,2.27,Cybersecurity,Minor
+T07624,Network Outage,Technology,No,2.05,Cloud,Minor
+T07626,Complex Investigation,Technology,No,1.19,Cybersecurity,Minor
+T07631,Parts Availability,Vendor,No,21.36,Cloud,Major
+T07636,Network Outage,Technology,No,1.63,Infrastructure,Minor
+T07641,Network Outage,Technology,No,3.0,Infrastructure,Minor
+T07642,Complex Investigation,Technology,No,0.73,Cybersecurity,Minor
+T07648,Network Outage,Technology,No,2.79,Infrastructure,Minor
+T07664,Complex Investigation,Technology,No,5.82,Cybersecurity,Moderate
+T07673,Complex Investigation,Technology,No,37.21,Infrastructure,Major
+T07683,Vendor Dependency,Vendor,No,7.86,Infrastructure,Moderate
+T07695,Complex Investigation,Technology,No,0.06,Cybersecurity,Minor
+T07701,Awaiting Customer Response,Customer,No,18.35,Support,Major
+T07704,Network Outage,Technology,No,1.55,Infrastructure,Minor
+T07709,Network Outage,Technology,No,4.77,Cloud,Moderate
+T07719,Awaiting Customer Response,Customer,No,0.91,Support,Minor
+T07723,Network Outage,Technology,No,7.72,Cybersecurity,Moderate
+T07727,Awaiting Customer Response,Customer,No,8.43,Support,Moderate
+T07734,Resource Shortage,People,Yes,0.91,Network,Minor
+T07735,Complex Investigation,Technology,No,130.54,Network,Major
+T07738,Awaiting Customer Response,Customer,No,17.37,Infrastructure,Major
+T07749,Complex Investigation,Technology,No,11.86,Infrastructure,Moderate
+T07750,Network Outage,Technology,No,2.11,Cloud,Minor
+T07765,Engineer Workload,People,Yes,1.45,Support,Minor
+T07778,Awaiting Customer Response,Customer,No,6.26,Network,Moderate
+T07780,Resource Shortage,People,Yes,1.16,Infrastructure,Minor
+T07785,Vendor Dependency,Vendor,No,0.12,Support,Minor
+T07789,Third-Party Dependency,Vendor,No,2.34,Infrastructure,Minor
+T07795,Parts Availability,Vendor,No,16.94,Infrastructure,Major
+T07796,Incorrect Ticket Assignment,Process,Yes,3.85,Network,Minor
+T07799,Parts Availability,Vendor,No,5.58,Network,Moderate
+T07801,Vendor Dependency,Vendor,No,15.51,Infrastructure,Major
+T07812,Complex Investigation,Technology,No,0.4,Cybersecurity,Minor
+T07813,Awaiting Customer Response,Customer,No,2.32,Infrastructure,Minor
+T07817,Complex Investigation,Technology,No,0.12,Infrastructure,Minor
+T07818,Vendor Dependency,Vendor,No,1.02,Cloud,Minor
+T07824,Third-Party Dependency,Vendor,No,12.64,Cloud,Major
+T07835,Resource Shortage,People,Yes,25.42,Cloud,Major
+T07836,Parts Availability,Vendor,No,0.43,Cybersecurity,Minor
+T07838,Change Approval Delay,Process,Yes,3.41,Cybersecurity,Minor
+T07840,Awaiting Customer Response,Customer,No,1.46,Infrastructure,Minor
+T07858,Change Approval Delay,Process,Yes,28.77,Cloud,Major
+T07872,Complex Investigation,Technology,No,12.78,Cybersecurity,Major
+T07874,Awaiting Customer Response,Customer,No,14.25,Network,Major
+T07881,Resource Shortage,People,Yes,5.51,Infrastructure,Moderate
+T07884,Complex Investigation,Technology,No,44.76,Support,Major
+T07891,Awaiting Customer Response,Customer,No,1.55,Infrastructure,Minor
+T07892,Vendor Dependency,Vendor,No,23.7,Support,Major
+T07899,Resource Shortage,People,Yes,27.2,Cloud,Major
+T07900,Parts Availability,Vendor,No,13.59,Support,Major
+T07903,Awaiting Customer Response,Customer,No,1.84,Cloud,Minor
+T07905,Network Outage,Technology,No,0.71,Network,Minor
+T07907,Third-Party Dependency,Vendor,No,0.59,Support,Minor
+T07921,Third-Party Dependency,Vendor,No,37.6,Infrastructure,Major
+T07922,Complex Investigation,Technology,No,2.96,Cloud,Minor
+T07927,Awaiting Customer Response,Customer,No,2.58,Infrastructure,Minor
+T07929,Complex Investigation,Technology,No,6.9,Cybersecurity,Moderate
+T07932,Awaiting Customer Response,Customer,No,2.18,Cloud,Minor
+T07942,Awaiting Customer Response,Customer,No,0.47,Support,Minor
+T07948,Resource Shortage,People,Yes,6.31,Cloud,Moderate
+T07949,Engineer Workload,People,Yes,0.23,Infrastructure,Minor
+T07950,Complex Investigation,Technology,No,9.02,Network,Moderate
+T07958,Complex Investigation,Technology,No,2.03,Cloud,Minor
+T07978,Engineer Workload,People,Yes,35.23,Support,Major
+T07980,Incorrect Ticket Assignment,Process,Yes,4.12,Cybersecurity,Moderate
+T07984,Third-Party Dependency,Vendor,No,22.01,Network,Major
+T08009,Engineer Workload,People,Yes,0.32,Cybersecurity,Minor
+T08018,Engineer Workload,People,Yes,2.57,Cloud,Minor
+T08029,Awaiting Customer Response,Customer,No,0.34,Infrastructure,Minor
+T08030,Complex Investigation,Technology,No,0.3,Infrastructure,Minor
+T08033,Complex Investigation,Technology,No,1.15,Support,Minor
+T08037,Incorrect Ticket Assignment,Process,Yes,15.21,Infrastructure,Major
+T08038,Awaiting Customer Response,Customer,No,13.64,Network,Major
+T08043,Complex Investigation,Technology,No,4.27,Infrastructure,Moderate
+T08045,Parts Availability,Vendor,No,0.13,Support,Minor
+T08055,Incorrect Ticket Assignment,Process,Yes,0.41,Cloud,Minor
+T08058,Third-Party Dependency,Vendor,No,5.41,Cloud,Moderate
+T08062,Awaiting Customer Response,Customer,No,4.01,Infrastructure,Moderate
+T08069,Engineer Workload,People,Yes,0.81,Cybersecurity,Minor
+T08075,Change Approval Delay,Process,Yes,4.46,Cloud,Moderate
+T08078,Engineer Workload,People,Yes,0.27,Infrastructure,Minor
+T08079,Parts Availability,Vendor,No,0.52,Support,Minor
+T08081,Engineer Workload,People,Yes,5.13,Infrastructure,Moderate
+T08082,Incorrect Ticket Assignment,Process,Yes,12.6,Cloud,Major
+T08087,Third-Party Dependency,Vendor,No,1.93,Support,Minor
+T08088,Engineer Workload,People,Yes,0.94,Infrastructure,Minor
+T08095,Network Outage,Technology,No,18.93,Network,Major
+T08108,Incorrect Ticket Assignment,Process,Yes,1.53,Support,Minor
+T08109,Incorrect Ticket Assignment,Process,Yes,5.3,Network,Moderate
+T08116,Awaiting Customer Response,Customer,No,1.19,Cybersecurity,Minor
+T08135,Parts Availability,Vendor,No,2.22,Support,Minor
+T08148,Engineer Workload,People,Yes,1.69,Network,Minor
+T08157,Network Outage,Technology,No,33.6,Cloud,Major
+T08158,Engineer Workload,People,Yes,3.99,Cloud,Minor
+T08163,Third-Party Dependency,Vendor,No,5.01,Cybersecurity,Moderate
+T08165,Incorrect Ticket Assignment,Process,Yes,0.24,Support,Minor
+T08170,Network Outage,Technology,No,0.05,Support,Minor
+T08188,Complex Investigation,Technology,No,4.1,Support,Moderate
+T08196,Complex Investigation,Technology,No,5.01,Cybersecurity,Moderate
+T08214,Network Outage,Technology,No,4.44,Support,Moderate
+T08230,Complex Investigation,Technology,No,0.42,Cloud,Minor
+T08233,Parts Availability,Vendor,No,0.85,Network,Minor
+T08241,Awaiting Customer Response,Customer,No,5.24,Cloud,Moderate
+T08246,Awaiting Customer Response,Customer,No,1.32,Cloud,Minor
+T08247,Change Approval Delay,Process,Yes,2.66,Network,Minor
+T08249,Vendor Dependency,Vendor,No,9.56,Cloud,Moderate
+T08257,Complex Investigation,Technology,No,48.39,Cybersecurity,Major
+T08270,Engineer Workload,People,Yes,9.47,Network,Moderate
+T08291,Awaiting Customer Response,Customer,No,24.94,Cloud,Major
+T08302,Awaiting Customer Response,Customer,No,5.75,Infrastructure,Moderate
+T08310,Complex Investigation,Technology,No,0.11,Cloud,Minor
+T08312,Engineer Workload,People,Yes,0.07,Cybersecurity,Minor
+T08345,Incorrect Ticket Assignment,Process,Yes,0.56,Support,Minor
+T08348,Engineer Workload,People,Yes,8.24,Cloud,Moderate
+T08351,Awaiting Customer Response,Customer,No,1.08,Support,Minor
+T08355,Vendor Dependency,Vendor,No,0.05,Infrastructure,Minor
+T08357,Incorrect Ticket Assignment,Process,Yes,10.52,Cloud,Moderate
+T08359,Complex Investigation,Technology,No,0.14,Network,Minor
+T08370,Resource Shortage,People,Yes,26.97,Support,Major
+T08374,Engineer Workload,People,Yes,5.53,Infrastructure,Moderate
+T08379,Awaiting Customer Response,Customer,No,0.06,Network,Minor
+T08386,Awaiting Customer Response,Customer,No,25.19,Network,Major
+T08389,Engineer Workload,People,Yes,44.07,Network,Major
+T08394,Engineer Workload,People,Yes,31.93,Network,Major
+T08395,Vendor Dependency,Vendor,No,6.14,Cloud,Moderate
+T08409,Resource Shortage,People,Yes,1.34,Cloud,Minor
+T08412,Complex Investigation,Technology,No,0.29,Cloud,Minor
+T08413,Network Outage,Technology,No,8.19,Infrastructure,Moderate
+T08415,Complex Investigation,Technology,No,0.3,Infrastructure,Minor
+T08416,Awaiting Customer Response,Customer,No,0.29,Infrastructure,Minor
+T08440,Engineer Workload,People,Yes,59.87,Cybersecurity,Major
+T08443,Awaiting Customer Response,Customer,No,1.04,Infrastructure,Minor
+T08454,Incorrect Ticket Assignment,Process,Yes,4.19,Cloud,Moderate
+T08460,Third-Party Dependency,Vendor,No,22.87,Cloud,Major
+T08462,Awaiting Customer Response,Customer,No,1.8,Cybersecurity,Minor
+T08463,Engineer Workload,People,Yes,3.09,Cybersecurity,Minor
+T08467,Vendor Dependency,Vendor,No,45.31,Infrastructure,Major
+T08468,Complex Investigation,Technology,No,12.45,Support,Major
+T08473,Vendor Dependency,Vendor,No,7.88,Cybersecurity,Moderate
+T08476,Awaiting Customer Response,Customer,No,0.53,Network,Minor
+T08478,Resource Shortage,People,Yes,1.74,Cloud,Minor
+T08479,Engineer Workload,People,Yes,0.11,Network,Minor
+T08486,Awaiting Customer Response,Customer,No,49.41,Cloud,Major
+T08496,Resource Shortage,People,Yes,4.44,Cloud,Moderate
+T08498,Awaiting Customer Response,Customer,No,9.26,Cybersecurity,Moderate
+T08506,Awaiting Customer Response,Customer,No,5.85,Cybersecurity,Moderate
+T08507,Engineer Workload,People,Yes,0.83,Network,Minor
+T08528,Awaiting Customer Response,Customer,No,3.87,Cloud,Minor
+T08537,Vendor Dependency,Vendor,No,4.83,Network,Moderate
+T08541,Complex Investigation,Technology,No,14.28,Support,Major
+T08553,Complex Investigation,Technology,No,9.25,Network,Moderate
+T08556,Incorrect Ticket Assignment,Process,Yes,1.11,Infrastructure,Minor
+T08557,Awaiting Customer Response,Customer,No,35.73,Network,Major
+T08569,Awaiting Customer Response,Customer,No,2.34,Infrastructure,Minor
+T08575,Parts Availability,Vendor,No,6.36,Infrastructure,Moderate
+T08582,Complex Investigation,Technology,No,4.65,Infrastructure,Moderate
+T08587,Awaiting Customer Response,Customer,No,7.11,Support,Moderate
+T08590,Change Approval Delay,Process,Yes,13.03,Network,Major
+T08596,Awaiting Customer Response,Customer,No,4.22,Network,Moderate
+T08603,Vendor Dependency,Vendor,No,7.45,Support,Moderate
+T08610,Complex Investigation,Technology,No,1.16,Cloud,Minor
+T08612,Network Outage,Technology,No,4.17,Cybersecurity,Moderate
+T08645,Complex Investigation,Technology,No,32.03,Network,Major
+T08657,Complex Investigation,Technology,No,1.02,Cybersecurity,Minor
+T08658,Resource Shortage,People,Yes,5.01,Support,Moderate
+T08667,Complex Investigation,Technology,No,12.59,Cloud,Major
+T08669,Awaiting Customer Response,Customer,No,31.79,Cloud,Major
+T08672,Network Outage,Technology,No,0.67,Cloud,Minor
+T08678,Vendor Dependency,Vendor,No,1.46,Support,Minor
+T08686,Complex Investigation,Technology,No,4.17,Infrastructure,Moderate
+T08708,Engineer Workload,People,Yes,2.84,Infrastructure,Minor
+T08715,Parts Availability,Vendor,No,4.55,Cybersecurity,Moderate
+T08730,Vendor Dependency,Vendor,No,4.38,Infrastructure,Moderate
+T08737,Complex Investigation,Technology,No,9.61,Infrastructure,Moderate
+T08738,Awaiting Customer Response,Customer,No,0.18,Cloud,Minor
+T08740,Awaiting Customer Response,Customer,No,17.73,Cloud,Major
+T08744,Incorrect Ticket Assignment,Process,Yes,6.87,Cybersecurity,Moderate
+T08745,Awaiting Customer Response,Customer,No,8.38,Network,Moderate
+T08758,Network Outage,Technology,No,43.43,Cybersecurity,Major
+T08762,Incorrect Ticket Assignment,Process,Yes,5.49,Cybersecurity,Moderate
+T08763,Third-Party Dependency,Vendor,No,18.03,Support,Major
+T08764,Resource Shortage,People,Yes,1.34,Support,Minor
+T08769,Incorrect Ticket Assignment,Process,Yes,4.59,Cybersecurity,Moderate
+T08776,Complex Investigation,Technology,No,1.2,Cybersecurity,Minor
+T08793,Parts Availability,Vendor,No,2.5,Cybersecurity,Minor
+T08795,Engineer Workload,People,Yes,1.63,Infrastructure,Minor
+T08799,Vendor Dependency,Vendor,No,0.42,Support,Minor
+T08801,Complex Investigation,Technology,No,43.58,Cybersecurity,Major
+T08809,Incorrect Ticket Assignment,Process,Yes,7.07,Cloud,Moderate
+T08815,Third-Party Dependency,Vendor,No,0.52,Cloud,Minor
+T08821,Third-Party Dependency,Vendor,No,9.06,Infrastructure,Moderate
+T08831,Parts Availability,Vendor,No,9.01,Infrastructure,Moderate
+T08844,Incorrect Ticket Assignment,Process,Yes,1.78,Network,Minor
+T08845,Complex Investigation,Technology,No,8.36,Network,Moderate
+T08848,Awaiting Customer Response,Customer,No,1.95,Network,Minor
+T08852,Awaiting Customer Response,Customer,No,3.43,Infrastructure,Minor
+T08855,Incorrect Ticket Assignment,Process,Yes,0.97,Infrastructure,Minor
+T08863,Engineer Workload,People,Yes,0.06,Infrastructure,Minor
+T08871,Network Outage,Technology,No,0.59,Cloud,Minor
+T08872,Complex Investigation,Technology,No,34.66,Infrastructure,Major
+T08881,Complex Investigation,Technology,No,15.95,Cloud,Major
+T08883,Engineer Workload,People,Yes,6.71,Network,Moderate
+T08894,Resource Shortage,People,Yes,0.13,Network,Minor
+T08910,Engineer Workload,People,Yes,0.85,Network,Minor
+T08911,Third-Party Dependency,Vendor,No,55.27,Cybersecurity,Major
+T08912,Awaiting Customer Response,Customer,No,16.87,Cybersecurity,Major
+T08913,Network Outage,Technology,No,2.8,Support,Minor
+T08914,Vendor Dependency,Vendor,No,3.45,Support,Minor
+T08916,Engineer Workload,People,Yes,6.34,Support,Moderate
+T08918,Complex Investigation,Technology,No,19.51,Cybersecurity,Major
+T08926,Engineer Workload,People,Yes,3.41,Cybersecurity,Minor
+T08936,Network Outage,Technology,No,4.74,Support,Moderate
+T08947,Change Approval Delay,Process,Yes,2.57,Support,Minor
+T08950,Engineer Workload,People,Yes,4.97,Infrastructure,Moderate
+T08951,Incorrect Ticket Assignment,Process,Yes,4.31,Support,Moderate
+T08955,Vendor Dependency,Vendor,No,1.43,Infrastructure,Minor
+T08956,Change Approval Delay,Process,Yes,5.39,Cloud,Moderate
+T08963,Incorrect Ticket Assignment,Process,Yes,4.74,Cybersecurity,Moderate
+T08981,Parts Availability,Vendor,No,6.6,Support,Moderate
+T08982,Parts Availability,Vendor,No,23.81,Cybersecurity,Major
+T08995,Complex Investigation,Technology,No,1.3,Cybersecurity,Minor
+T09001,Awaiting Customer Response,Customer,No,60.86,Cybersecurity,Major
+T09002,Complex Investigation,Technology,No,0.09,Cloud,Minor
+T09020,Change Approval Delay,Process,Yes,26.55,Network,Major
+T09026,Awaiting Customer Response,Customer,No,4.03,Support,Moderate
+T09030,Incorrect Ticket Assignment,Process,Yes,1.28,Network,Minor
+T09035,Third-Party Dependency,Vendor,No,3.96,Network,Minor
+T09036,Incorrect Ticket Assignment,Process,Yes,11.17,Network,Moderate
+T09039,Network Outage,Technology,No,28.69,Cybersecurity,Major
+T09054,Engineer Workload,People,Yes,0.37,Infrastructure,Minor
+T09055,Incorrect Ticket Assignment,Process,Yes,0.18,Cybersecurity,Minor
+T09056,Network Outage,Technology,No,69.45,Cybersecurity,Major
+T09078,Engineer Workload,People,Yes,1.37,Network,Minor
+T09082,Engineer Workload,People,Yes,0.93,Cybersecurity,Minor
+T09084,Resource Shortage,People,Yes,27.93,Network,Major
+T09092,Vendor Dependency,Vendor,No,0.5,Infrastructure,Minor
+T09106,Awaiting Customer Response,Customer,No,1.51,Support,Minor
+T09108,Engineer Workload,People,Yes,3.8,Network,Minor
+T09118,Third-Party Dependency,Vendor,No,8.04,Infrastructure,Moderate
+T09122,Incorrect Ticket Assignment,Process,Yes,6.74,Support,Moderate
+T09124,Parts Availability,Vendor,No,0.61,Cloud,Minor
+T09125,Resource Shortage,People,Yes,0.41,Network,Minor
+T09128,Complex Investigation,Technology,No,2.88,Network,Minor
+T09134,Awaiting Customer Response,Customer,No,14.92,Cloud,Major
+T09149,Third-Party Dependency,Vendor,No,0.8,Cloud,Minor
+T09155,Engineer Workload,People,Yes,22.1,Network,Major
+T09156,Incorrect Ticket Assignment,Process,Yes,1.29,Cloud,Minor
+T09158,Awaiting Customer Response,Customer,No,3.53,Cybersecurity,Minor
+T09163,Awaiting Customer Response,Customer,No,10.42,Support,Moderate
+T09165,Engineer Workload,People,Yes,1.0,Support,Minor
+T09166,Resource Shortage,People,Yes,48.65,Support,Major
+T09169,Network Outage,Technology,No,1.18,Cybersecurity,Minor
+T09170,Engineer Workload,People,Yes,1.42,Cloud,Minor
+T09171,Incorrect Ticket Assignment,Process,Yes,4.73,Infrastructure,Moderate
+T09181,Vendor Dependency,Vendor,No,0.51,Cloud,Minor
+T09194,Complex Investigation,Technology,No,4.8,Network,Moderate
+T09195,Awaiting Customer Response,Customer,No,3.01,Support,Minor
+T09196,Awaiting Customer Response,Customer,No,1.3,Cloud,Minor
+T09198,Awaiting Customer Response,Customer,No,4.97,Infrastructure,Moderate
+T09202,Complex Investigation,Technology,No,6.78,Network,Moderate
+T09210,Parts Availability,Vendor,No,1.46,Cybersecurity,Minor
+T09213,Engineer Workload,People,Yes,4.03,Cybersecurity,Moderate
+T09227,Network Outage,Technology,No,2.0,Infrastructure,Minor
+T09237,Complex Investigation,Technology,No,0.2,Network,Minor
+T09248,Vendor Dependency,Vendor,No,2.44,Support,Minor
+T09251,Network Outage,Technology,No,6.13,Cloud,Moderate
+T09261,Incorrect Ticket Assignment,Process,Yes,3.8,Network,Minor
+T09278,Awaiting Customer Response,Customer,No,44.62,Cybersecurity,Major
+T09279,Incorrect Ticket Assignment,Process,Yes,18.92,Infrastructure,Major
+T09283,Awaiting Customer Response,Customer,No,0.12,Infrastructure,Minor
+T09300,Vendor Dependency,Vendor,No,9.6,Cloud,Moderate
+T09302,Change Approval Delay,Process,Yes,42.53,Infrastructure,Major
+T09309,Awaiting Customer Response,Customer,No,0.09,Infrastructure,Minor
+T09319,Awaiting Customer Response,Customer,No,1.59,Network,Minor
+T09328,Engineer Workload,People,Yes,1.51,Support,Minor
+T09329,Change Approval Delay,Process,Yes,1.27,Cloud,Minor
+T09334,Resource Shortage,People,Yes,2.71,Network,Minor
+T09346,Engineer Workload,People,Yes,4.05,Support,Moderate
+T09347,Awaiting Customer Response,Customer,No,4.83,Network,Moderate
+T09370,Awaiting Customer Response,Customer,No,3.27,Network,Minor
+T09371,Third-Party Dependency,Vendor,No,1.9,Infrastructure,Minor
+T09376,Third-Party Dependency,Vendor,No,0.57,Support,Minor
+T09381,Awaiting Customer Response,Customer,No,2.32,Cloud,Minor
+T09385,Third-Party Dependency,Vendor,No,4.95,Cloud,Moderate
+T09390,Parts Availability,Vendor,No,9.44,Support,Moderate
+T09403,Network Outage,Technology,No,142.47,Infrastructure,Major
+T09413,Engineer Workload,People,Yes,4.44,Cybersecurity,Moderate
+T09437,Engineer Workload,People,Yes,1.45,Network,Minor
+T09440,Engineer Workload,People,Yes,7.88,Infrastructure,Moderate
+T09443,Parts Availability,Vendor,No,6.91,Support,Moderate
+T09456,Awaiting Customer Response,Customer,No,21.82,Network,Major
+T09465,Awaiting Customer Response,Customer,No,27.1,Cloud,Major
+T09468,Resource Shortage,People,Yes,20.41,Cybersecurity,Major
+T09476,Complex Investigation,Technology,No,6.29,Cloud,Moderate
+T09485,Incorrect Ticket Assignment,Process,Yes,1.77,Support,Minor
+T09491,Parts Availability,Vendor,No,0.3,Network,Minor
+T09499,Third-Party Dependency,Vendor,No,10.88,Support,Moderate
+T09500,Awaiting Customer Response,Customer,No,1.42,Network,Minor
+T09511,Parts Availability,Vendor,No,56.41,Infrastructure,Major
+T09513,Engineer Workload,People,Yes,17.32,Cybersecurity,Major
+T09514,Network Outage,Technology,No,12.95,Infrastructure,Major
+T09518,Awaiting Customer Response,Customer,No,0.46,Infrastructure,Minor
+T09521,Complex Investigation,Technology,No,3.5,Support,Minor
+T09522,Network Outage,Technology,No,2.44,Cybersecurity,Minor
+T09527,Change Approval Delay,Process,Yes,3.59,Network,Minor
+T09535,Complex Investigation,Technology,No,3.19,Network,Minor
+T09545,Engineer Workload,People,Yes,3.93,Cloud,Minor
+T09551,Vendor Dependency,Vendor,No,0.28,Network,Minor
+T09556,Network Outage,Technology,No,42.91,Support,Major
+T09557,Vendor Dependency,Vendor,No,52.59,Infrastructure,Major
+T09560,Awaiting Customer Response,Customer,No,73.82,Infrastructure,Major
+T09562,Change Approval Delay,Process,Yes,0.67,Infrastructure,Minor
+T09581,Complex Investigation,Technology,No,30.44,Cybersecurity,Major
+T09618,Parts Availability,Vendor,No,138.13,Network,Major
+T09619,Incorrect Ticket Assignment,Process,Yes,5.61,Support,Moderate
+T09632,Parts Availability,Vendor,No,0.79,Cybersecurity,Minor
+T09640,Engineer Workload,People,Yes,0.21,Cloud,Minor
+T09646,Parts Availability,Vendor,No,24.83,Support,Major
+T09651,Awaiting Customer Response,Customer,No,6.93,Support,Moderate
+T09658,Parts Availability,Vendor,No,62.26,Support,Major
+T09666,Third-Party Dependency,Vendor,No,0.33,Infrastructure,Minor
+T09674,Awaiting Customer Response,Customer,No,2.5,Support,Minor
+T09687,Third-Party Dependency,Vendor,No,65.66,Network,Major
+T09690,Engineer Workload,People,Yes,1.68,Support,Minor
+T09695,Network Outage,Technology,No,4.27,Infrastructure,Moderate
+T09705,Complex Investigation,Technology,No,2.41,Support,Minor
+T09707,Vendor Dependency,Vendor,No,7.89,Cloud,Moderate
+T09712,Complex Investigation,Technology,No,2.46,Cloud,Minor
+T09714,Network Outage,Technology,No,5.02,Infrastructure,Moderate
+T09717,Engineer Workload,People,Yes,2.78,Network,Minor
+T09725,Resource Shortage,People,Yes,5.59,Network,Moderate
+T09727,Parts Availability,Vendor,No,2.03,Cybersecurity,Minor
+T09736,Complex Investigation,Technology,No,0.09,Infrastructure,Minor
+T09743,Complex Investigation,Technology,No,0.38,Support,Minor
+T09748,Complex Investigation,Technology,No,0.39,Infrastructure,Minor
+T09749,Engineer Workload,People,Yes,1.84,Cybersecurity,Minor
+T09762,Complex Investigation,Technology,No,9.85,Infrastructure,Moderate
+T09768,Awaiting Customer Response,Customer,No,1.46,Infrastructure,Minor
+T09774,Vendor Dependency,Vendor,No,66.49,Cybersecurity,Major
+T09787,Awaiting Customer Response,Customer,No,2.36,Network,Minor
+T09789,Resource Shortage,People,Yes,7.32,Support,Moderate
+T09790,Engineer Workload,People,Yes,3.84,Cybersecurity,Minor
+T09797,Engineer Workload,People,Yes,2.0,Cloud,Minor
+T09801,Complex Investigation,Technology,No,29.91,Network,Major
+T09818,Engineer Workload,People,Yes,7.48,Cloud,Moderate
+T09831,Engineer Workload,People,Yes,1.48,Network,Minor
+T09833,Incorrect Ticket Assignment,Process,Yes,1.33,Support,Minor
+T09834,Engineer Workload,People,Yes,1.41,Support,Minor
+T09835,Incorrect Ticket Assignment,Process,Yes,0.06,Infrastructure,Minor
+T09841,Awaiting Customer Response,Customer,No,1.96,Cloud,Minor
+T09843,Vendor Dependency,Vendor,No,0.1,Network,Minor
+T09856,Parts Availability,Vendor,No,2.09,Support,Minor
+T09883,Vendor Dependency,Vendor,No,2.07,Cybersecurity,Minor
+T09896,Engineer Workload,People,Yes,2.21,Support,Minor
+T09907,Engineer Workload,People,Yes,2.91,Cybersecurity,Minor
+T09915,Network Outage,Technology,No,1.8,Network,Minor
+T09922,Engineer Workload,People,Yes,83.3,Support,Major
+T09923,Engineer Workload,People,Yes,0.8,Support,Minor
+T09925,Awaiting Customer Response,Customer,No,0.54,Network,Minor
+T09932,Resource Shortage,People,Yes,0.6,Support,Minor
+T09934,Engineer Workload,People,Yes,36.53,Cybersecurity,Major
+T09936,Engineer Workload,People,Yes,6.68,Support,Moderate
+T09944,Vendor Dependency,Vendor,No,4.36,Cloud,Moderate
+T09951,Vendor Dependency,Vendor,No,4.59,Infrastructure,Moderate
+T09959,Vendor Dependency,Vendor,No,7.79,Cybersecurity,Moderate
+T09965,Complex Investigation,Technology,No,20.67,Cloud,Major
+T09971,Complex Investigation,Technology,No,4.67,Network,Moderate
+T09987,Complex Investigation,Technology,No,1.43,Cybersecurity,Minor
+T09992,Third-Party Dependency,Vendor,No,4.94,Infrastructure,Moderate

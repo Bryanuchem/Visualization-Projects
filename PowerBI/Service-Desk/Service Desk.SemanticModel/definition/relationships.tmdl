@@ -1,0 +1,32 @@
+relationship AutoDetected_3d4075c9-22d2-4124-940f-26f722568268
+	fromColumn: tickets.Client_ID
+	toColumn: clients.Client_ID
+
+relationship AutoDetected_fa4dae5c-0892-4854-8db9-193501583904
+	fromColumn: tickets.Engineer_ID
+	toColumn: engineers.Engineer_ID
+
+relationship ccfb393a-19f7-4d28-beff-ca6458047f00
+	joinOnDateBehavior: datePartOnly
+	fromColumn: calendar.Date
+	toColumn: LocalDateTable_d600ceb7-8bc5-4002-bcae-eb7f234a3c95.Date
+
+relationship 126c130d-2b7f-46dd-bd3c-984ef2558608
+	joinOnDateBehavior: datePartOnly
+	fromColumn: tickets.Close_Date
+	toColumn: LocalDateTable_2a2517f7-9a75-44fe-8536-a76859873611.Date
+
+relationship 137eb0d8-77a0-25af-e023-95270fb3c24b
+	isActive: false
+	fromColumn: tickets.'Close Date Only'
+	toColumn: calendar.Date
+
+relationship 22be3148-74a1-46ff-91ef-0de9f0006541
+	joinOnDateBehavior: datePartOnly
+	fromColumn: tickets.Open_Date
+	toColumn: LocalDateTable_4434d327-6b96-486a-a55a-4271d37d870d.Date
+
+relationship 4f88d894-1d83-4398-ba27-b41106ee9441
+	fromColumn: tickets.'Open Date Only'
+	toColumn: calendar.Date
+

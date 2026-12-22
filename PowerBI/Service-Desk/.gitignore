@@ -1,0 +1,7 @@
+**/.pbi/
+**/cache.abf
+**/localSettings.json
+__pycache__/
+private-reference/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,138 @@
+table clients
+	lineageTag: 576411d2-5e12-4fba-a731-3e23325481b7
+
+	measure 'Tickets Per Client' =
+			
+			DIVIDE(
+			    [Total Tickets],
+			    DISTINCTCOUNT(Tickets[Client_ID])
+			)
+		displayFolder: Client Measures
+		lineageTag: 2edd3700-d1fe-429d-b259-291434cc67ea
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		isHidden
+
+
+	measure 'Avg Client Value' =
+			
+			AVERAGE(Clients[Monthly_Value_NGN])
+		displayFolder: Client Measures
+		lineageTag: 61d9258d-6be9-4428-a0f1-3da64cd98fb5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		isHidden
+
+
+	measure 'Total Monthly Revenue' =
+			
+			SUM(Clients[Monthly_Value_NGN])
+		formatString: 0
+		displayFolder: Client Measures
+		lineageTag: 3e258d13-ab18-4ab4-83de-a2da3f66966b
+		isHidden
+
+
+	measure 'Annual Revenue' =
+			
+			[Total Monthly Revenue] * 12
+		formatString: 0
+		displayFolder: Client Measures
+		lineageTag: eef69bbb-265c-44a9-8501-dc0b59d83a33
+		isHidden
+
+
+	measure 'Active Clients %' = ```
+			
+			VAR _SelectedActiveClients = 
+			    CALCULATE(
+			        DISTINCTCOUNT(clients[Client_ID]), 
+			        clients[Monthly_Value_NGN] > 0,
+			        CROSSFILTER(tickets[Client_ID], clients[Client_ID], Both)
+			    )
+			VAR _TotalAllClients = 
+			    CALCULATE(
+			        DISTINCTCOUNT(clients[Client_ID]), 
+			        ALL(clients)
+			    )
+			VAR _Percentage = 
+			    DIVIDE(_SelectedActiveClients, _TotalAllClients)
+			RETURN
+			FORMAT(_Percentage, "0.0%") & " of total"
+			```
+		displayFolder: Client Measures
+		lineageTag: cc84d3c2-2cb6-4f80-a614-c64d7276ebc8
+		isHidden
+
+
+	measure 'Annual Revenue Formatted' =
+			
+			VAR _Revenue = [Annual Revenue]
+			RETURN
+			IF(
+			    _Revenue >= 1000000000,
+			    "₦" & FORMAT(_Revenue / 1000000000, "0.0") & "B",
+			    "₦" & FORMAT(_Revenue / 1000000, "0.0") & "M"
+			)
+		lineageTag: b3868b2d-14c4-446d-a659-4184a19c887f
+		isHidden
+
+
+	column Client_ID
+		dataType: string
+		isHidden
+		lineageTag: b1ef81a4-4aad-4157-81a0-06fbf96053d3
+		summarizeBy: none
+		sourceColumn: Client_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Client_Name
+		dataType: string
+		lineageTag: 3edd7d8f-603f-4442-9d37-33e9782b7bc5
+		summarizeBy: none
+		sourceColumn: Client_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Industry
+		dataType: string
+		lineageTag: ab016b62-4153-4aa4-ba1a-5f86a243cda0
+		summarizeBy: none
+		sourceColumn: Industry
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contract_Type
+		dataType: string
+		lineageTag: 5637e799-169a-4d73-94fd-fd169bba5119
+		summarizeBy: none
+		sourceColumn: Contract_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monthly_Value_NGN
+		dataType: int64
+		formatString: 0
+		lineageTag: 7903e1dc-cb46-4812-a6e1-81f1463a555d
+		summarizeBy: none
+		sourceColumn: Monthly_Value_NGN
+
+		annotation SummarizationSetBy = Automatic
+
+	partition clients = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Text.Combine({
+				        "hVbLUuM6EN3PV+gDemE9/NByCAlM1RBSE4ZbdTeUsDWOCttKyTZ3/Pe3pZDEiUkoFhCi426d0+e0Z5XRTffy4xZmu7+Wqtbwoyn6tnMDzGzTOZV3L0/DVsMDftpUw8uzqnr9srxbfptFEYV/dWO6DXlQTf8Hz/bONCXc23ZrOlWZbgD8RpW6IGvt3k2uW2AsoZRnHs5g5UytyU9bmrYzeQvzos9VZ2wDN6o1OVn32611HQjJIxFHHsRhad8V+aU7ZSr4+LVyujZ9fTjPWCwzGooIuNVVp8i9VlW3+aI3ntE0iz0shpnTbUfW+cbaqoXTG551l3DOI+ZhCdwgP/+od03mjXblAE863zS2suUn9XgksyiTHpjCg+6cJQtri3Z/rdMyLEtjycKlMvi+1X/Jva0KbOfCeYFkcR6eLuFZuw4RN6p5O+Fg3nTabZ1pNVApOWLwPI3gzmndLIyuCrJQrm5hx1+unD7BMCYppR5DYf02VKbR2FanJ5RNLk+pSGiUeiiDR/dqOvKkK53b+qTBc2l5klIhQkUOa2wES5bkyalCu69kknGccY8UsDJNo/JKk0fk7YtOWYQ/PBCDY2EdanuY05G8k04zmfKgLk3gl3kPrWrfatOGA5+rxlDjHS0p3GiV24Y86MLkqhrZ47yWyDjPUuFROBvVdqPILXrKmdf+vM3TcjyNGUtDkxJ+o5kH8mByZ/+YRjW5HgNHsiOEJtIzwiJY93WN4n0Eh9HnKkx4oYImwcyMwh2OsG72dj4mwUSERFDG/QUZg6X+27dktcHBVBcjAL3FklCF49Owsb9oyRIV0LuQOs7zhExkU2SJhwq4V+7VOrLemO3W464ITnE0aeRHk+GcVLYvlkFwRFxOtphlPPGmZjgkdlAVfmU6vPAoFY/ECz/BLNCA0+FMUer/FH5L7pztt9f44yxLUuaFZhnMcRhL7/CPvLlg7kikgoX7SFj0LXZPVip/U+UZEePJSJmIfBUe+f7KTUcWPQ6CJt9ztGg9jJiYGo0mSKEnnlN4cjhOZKZCEuxVHleKMTVTLzDH/Nh2pkYpZv4KPuSm9pdU4lLwxznMVYvPac721iWNuMCtEEjnAoO0srm3yZHrEXvnwIxGQVweY6KqpsCK+P8jdOINEeGg+w3EE5hjAGoyevqFUac4pzz1OvEU93cbWMf13fZVd3qviUnQI9muwQx+6lLlA3nGVwHUqz3QOJFJoAfljkrp/VHbZjgsyj1q0iTaNxYeJCJYafV2SPsv0kJIgYHtcRQe1VuY+f1yvQ6lPOEi9WQKBmtT7RN4sgTPVEtYJGSAcfjtXtUhnkZSTP1FIxmFgBIC1jXKPE7Ei/kr0C9M+qUkYlgY50d+Y/GJn4T+ya7mcXhREQkqjmHtJ3Ln5Sv+4ixKGQ3FUliGQ5g3x4V0sUuWZFLsxMv2rxLrAT3kXwwuEokvYXHs3SwkfPj4+MpyJapoyuI49iswjnaiYsCdSn0FjWZNBZXf/gc="
+				    }, ""), BinaryEncoding.Base64), Compression.Deflate),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Client_ID", type text}, {"Client_Name", type text}, {"Industry", type text}, {"Contract_Type", type text}, {"Monthly_Value_NGN", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

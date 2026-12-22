@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-NG
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["calendar","clients","tickets","engineers"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table calendar
+ref table DateTableTemplate_3d313dcc-ad1f-42e0-b11c-4f59ca26de58
+ref table clients
+ref table tickets
+ref table engineers
+ref table LocalDateTable_d600ceb7-8bc5-4002-bcae-eb7f234a3c95
+ref table LocalDateTable_2a2517f7-9a75-44fe-8536-a76859873611
+ref table LocalDateTable_4434d327-6b96-486a-a55a-4271d37d870d
+
+ref cultureInfo en-US
+

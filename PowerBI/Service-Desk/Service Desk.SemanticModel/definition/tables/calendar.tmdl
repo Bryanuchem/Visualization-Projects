@@ -1,0 +1,135 @@
+table calendar
+	lineageTag: 44f2b9d1-1a58-469f-af24-c4c52298a229
+
+	measure 'Last Refresh' =
+			
+			"Last Refreshed: " &
+			FORMAT(NOW(), "dd mmm yyyy, hh:mm AM/PM")
+		lineageTag: c36843ef-dc79-423c-a76e-77cbb7296d50
+		isHidden
+
+
+	measure 'Date as' = ```
+			
+			FORMAT(NOW(), "DD MMM YYYY")
+			
+			```
+		lineageTag: fe940a0c-3cac-49c8-a857-b898a34c6cbb
+		isHidden
+
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a20db579-725d-40bb-bc6a-70966ed8a6c8
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: ccfb393a-19f7-4d28-beff-ca6458047f00
+			defaultHierarchy: LocalDateTable_d600ceb7-8bc5-4002-bcae-eb7f234a3c95.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: f98637d6-2b55-4643-ab1b-7ebaccf6b6f2
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: dfe4b703-f479-4aaf-b9dd-a49b11f4fb9f
+		summarizeBy: sum
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Name
+		dataType: string
+		lineageTag: b94b506b-638a-445b-b602-17e067578ad4
+		summarizeBy: none
+		sourceColumn: Month_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: f8612777-541a-49c7-ad50-7c2bddfa45e2
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Year' =
+			
+			FORMAT(Calendar[Date], "MMM yyyy")
+		lineageTag: 7840fe34-1027-4599-940d-64ad8cb389ce
+		summarizeBy: none
+		sortByColumn: 'Month Year Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Year Sort' =
+			
+			YEAR(Calendar[Date]) * 100 + MONTH(Calendar[Date])
+		formatString: 0
+		lineageTag: 8bc6395b-9a1e-4c67-bc7c-24cb09ddd83a
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number' = ```
+			MONTH(Calendar[Date])
+			
+			```
+		formatString: 0
+		lineageTag: faba0974-4558-4904-94ae-d22f18347ecf
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Name' = FORMAT(Calendar[Date], "MMMM")
+		lineageTag: d2b344ff-457a-46a2-91de-febbc66c4002
+		summarizeBy: none
+		sortByColumn: 'Month Number'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarterr = "Q" & QUARTER(Calendar[Date])
+		lineageTag: 04a1e656-0a84-4b62-954e-e380bc8b0da0
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year Month' = FORMAT(Calendar[Date], "YYYY-MM")
+		lineageTag: 68f540e9-e5b9-446d-99c5-e0872791cea2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition calendar = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Text.Combine({
+				        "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"
+				    }, ""), BinaryEncoding.Base64), Compression.Deflate),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Date", type date}, {"Year", Int64.Type}, {"Month", Int64.Type}, {"Month_Name", type text}, {"Quarter", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

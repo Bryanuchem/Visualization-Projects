@@ -1,0 +1,87 @@
+table engineers
+	lineageTag: 3fda4c73-e010-4899-9dbb-11d9efe09214
+
+	measure 'Total Engineers' =
+			
+			DISTINCTCOUNT(Engineers[Engineer_ID])
+		formatString: 0
+		displayFolder: Engineer Measures
+		lineageTag: b896071c-525d-4313-8bc4-f989314e1728
+		isHidden
+
+
+	measure 'Tickets Per Engineer' =
+			
+			DIVIDE(
+			    [Total Tickets],
+			    [Total Engineers]
+			)
+		displayFolder: Engineer Measures
+		lineageTag: e9955bc6-cc06-4041-8085-f34dd462ac85
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		isHidden
+
+
+	measure 'Avg Engineer Satisfaction' =
+			
+			AVERAGE(Tickets[Satisfaction_Score])
+		displayFolder: Engineer Measures
+		lineageTag: d80857f6-9ca0-4fc3-a110-8f4133114fdc
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		isHidden
+
+
+	column Engineer_ID
+		dataType: string
+		isHidden
+		lineageTag: dbe24b51-167b-49a8-8ca0-ece26b5265ea
+		summarizeBy: none
+		sourceColumn: Engineer_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Engineer_Name
+		dataType: string
+		lineageTag: ee219ee6-8e56-40b4-b9e4-5d7077414e84
+		summarizeBy: none
+		sourceColumn: Engineer_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Team
+		dataType: string
+		lineageTag: 0dab2759-af7d-4548-ba91-8d8bd7b0be67
+		summarizeBy: none
+		sourceColumn: Team
+
+		annotation SummarizationSetBy = Automatic
+
+	column Experience_Level
+		dataType: string
+		lineageTag: 42a4dcd0-ecdd-4855-ad95-884bd977f57c
+		summarizeBy: none
+		sourceColumn: Experience_Level
+
+		annotation SummarizationSetBy = Automatic
+
+	partition engineers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Text.Combine({
+				        "bZHLboMwEEX3/Yp+gCMxPBKyTlkkStike0TJNLKaGDTYbfP3dVXhGYp3V7oH+/pQmas2iNTsX1Q15bq9o3rF9q6q7wFJo+mwOeIn3p6qJIEAPoM6u2HoyaqDM7qn3zrlOg31SV9W4YCMiSwQZ5wOyLnO1e7Wu8v884L7Qu0eb0gjdo60fcy5NXPr+JANExtVo/3q6WNOlEyUgeCpW663yxoSYSoJfVAF0iREngrCpc+xhSBkQrb8HSBs+rw379SOllxnHaHAhFSfozcJnz5H1gqdPv8BfINQCWVEhnDp87+hwWkqnKYLpz8="
+				    }, ""), BinaryEncoding.Base64), Compression.Deflate),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type",{{"Column1", "Engineer_ID"}, {"Column2", "Engineer_Name"}, {"Column3", "Team"}, {"Column4", "Experience_Level"}}),
+				    #"Removed Top Rows" = Table.Skip(#"Renamed Columns",1)
+				in
+				    #"Removed Top Rows"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

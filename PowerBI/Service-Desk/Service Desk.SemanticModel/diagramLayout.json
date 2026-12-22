@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 552.30422535211267,
+            "y": 0
+          },
+          "nodeIndex": "calendar",
+          "nodeLineageTag": "44f2b9d1-1a58-469f-af24-c4c52298a229",
+          "size": {
+            "height": 407.14366197183108,
+            "width": 231.83661971830986
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 11.600207014479309,
+            "y": 581.85486054908506
+          },
+          "nodeIndex": "clients",
+          "nodeLineageTag": "576411d2-5e12-4fba-a731-3e23325481b7",
+          "size": {
+            "height": 334.61098751890779,
+            "width": 301.98534723177158
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 546.49577464788752,
+            "y": 505.69014084507052
+          },
+          "nodeIndex": "tickets",
+          "nodeLineageTag": "c3905d37-12a7-4057-ad90-9ae60248e04b",
+          "size": {
+            "height": 491.7186791935959,
+            "width": 228.56117222145826
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1046.9587368567522,
+            "y": 616.10006491385263
+          },
+          "nodeIndex": "engineers",
+          "nodeLineageTag": "3fda4c73-e010-4899-9dbb-11d9efe09214",
+          "size": {
+            "height": 279.84225352112674,
+            "width": 259.96056338028166
+          },
+          "zIndex": 2
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 73.545259435894351,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

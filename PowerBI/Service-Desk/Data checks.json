@@ -1,0 +1,23 @@
+{
+  "pages": 4,
+  "native_visual_definitions": 254,
+  "ticket_rows": 10000,
+  "resolved": 9260,
+  "sla_eligible": 9260,
+  "sla_met": 7848,
+  "sla_misses": 1412,
+  "sla_attainment": 0.8475161987041037,
+  "scenario_target": 0.9,
+  "months_reaching_target": 0,
+  "cohort_month_count": 24,
+  "high_priority_resolved": 1900,
+  "high_priority_misses": 650,
+  "strict_fcr_count": 3953,
+  "reopened_resolved": 402,
+  "escalated_all": 1843,
+  "mean_resolution_hours": 20.772687904967604,
+  "rated_resolved": 8128,
+  "mean_satisfaction_resolved": 4.2409940944881885,
+  "backlog_over_7_days": 740,
+  "monthly_contract_value_ngn": 139587007
+}
