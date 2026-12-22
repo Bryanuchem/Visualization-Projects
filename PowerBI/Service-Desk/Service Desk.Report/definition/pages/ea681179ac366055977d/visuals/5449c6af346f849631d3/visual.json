@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "5449c6af346f849631d3",
   "position": {
-    "x": 41,
-    "y": 695,
+    "x": 28,
+    "y": 700,
     "z": 57000,
-    "height": 263,
-    "width": 1518,
+    "height": 450,
+    "width": 1544,
     "tabOrder": 57000
   },
   "visual": {
@@ -18,7 +18,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "11D"
                 }
               }
             },
@@ -41,6 +41,20 @@
                       "Value": "'#101D34'"
                     }
                   }
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -123,7 +137,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "5D"
                 }
               }
             }
@@ -139,7 +153,226 @@
             "show": {
               "expr": {
                 "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DDE6EF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Engineer workload and outcomes'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14243D'"
+                    }
+                  }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sort by any column. SLA is hidden below 30 eligible resolutions. Compare case mix before interpreting outcomes.'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#536780'"
+                    }
+                  }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'None'"
                 }
               }
             }
@@ -164,7 +397,7 @@
               },
               "queryRef": "engineers.Engineer_Name",
               "nativeQueryRef": "Engineer_Name",
-              "active": true
+              "displayName": "Engineer"
             },
             {
               "field": {
@@ -179,7 +412,7 @@
               },
               "queryRef": "engineers.Team",
               "nativeQueryRef": "Team",
-              "active": true
+              "displayName": "Team"
             },
             {
               "field": {
@@ -193,7 +426,8 @@
                 }
               },
               "queryRef": "tickets.Ticket intake",
-              "nativeQueryRef": "Ticket intake"
+              "nativeQueryRef": "Ticket intake",
+              "displayName": "Intake"
             },
             {
               "field": {
@@ -207,7 +441,8 @@
                 }
               },
               "queryRef": "tickets.Resolved cohort",
-              "nativeQueryRef": "Resolved cohort"
+              "nativeQueryRef": "Resolved cohort",
+              "displayName": "Resolved"
             },
             {
               "field": {
@@ -221,7 +456,8 @@
                 }
               },
               "queryRef": "tickets.Unresolved snapshot",
-              "nativeQueryRef": "Unresolved snapshot"
+              "nativeQueryRef": "Unresolved snapshot",
+              "displayName": "Unresolved"
             },
             {
               "field": {
@@ -235,7 +471,8 @@
                 }
               },
               "queryRef": "tickets.Mean resolution",
-              "nativeQueryRef": "Mean resolution"
+              "nativeQueryRef": "Mean resolution",
+              "displayName": "Mean resolution"
             },
             {
               "field": {
@@ -249,7 +486,8 @@
                 }
               },
               "queryRef": "tickets.P90 resolution",
-              "nativeQueryRef": "P90 resolution"
+              "nativeQueryRef": "P90 resolution",
+              "displayName": "P90 resolution"
             },
             {
               "field": {
@@ -263,7 +501,8 @@
                 }
               },
               "queryRef": "tickets.Engineer SLA with sample",
-              "nativeQueryRef": "Engineer SLA with sample"
+              "nativeQueryRef": "Engineer SLA with sample",
+              "displayName": "SLA %"
             },
             {
               "field": {
@@ -277,7 +516,8 @@
                 }
               },
               "queryRef": "tickets.Mean satisfaction",
-              "nativeQueryRef": "Mean satisfaction"
+              "nativeQueryRef": "Mean satisfaction",
+              "displayName": "CSAT / 5"
             },
             {
               "field": {
@@ -291,7 +531,8 @@
                 }
               },
               "queryRef": "tickets.Rated resolutions",
-              "nativeQueryRef": "Rated resolutions"
+              "nativeQueryRef": "Rated resolutions",
+              "displayName": "Ratings"
             }
           ]
         }

@@ -54,4 +54,4 @@ From the project folder, run the following command with Python 3. The script use
 python audit.py
 ```
 
-Compare the output with [Data checks.json](Data%20checks.json). The audit checks the bundled data and report definitions. Opening, refreshing and testing interactions in Windows Power BI Desktop remain unverified.
+Compare the output with [Data checks.json](Data%20checks.json). The audit checks the bundled data and report definitions. The project was opened in Windows Power BI Desktop and the corrected four-page layout was reviewed by the project owner. See [Desktop validation](DESKTOP_VALIDATION.md). The static audit does not replace refresh and interaction testing.

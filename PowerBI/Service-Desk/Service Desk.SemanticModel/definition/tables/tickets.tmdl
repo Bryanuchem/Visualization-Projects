@@ -67,8 +67,8 @@ table tickets
 		displayFolder: SLA Measures
 		lineageTag: 64cd3b6b-06c0-4d3c-b29e-bbcda6494668
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	measure 'SLA Breaches' =
@@ -92,8 +92,8 @@ table tickets
 		displayFolder: SLA Measures
 		lineageTag: 51d47660-3dba-419f-a200-96fa8a9e2b9f
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	measure 'Avg Resolution Time' =
@@ -111,8 +111,8 @@ table tickets
 		displayFolder: Resolution Measures
 		lineageTag: 89df038e-9479-41af-928a-59b1e122b0cf
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	measure 'Slowest Resolution' =
@@ -121,8 +121,8 @@ table tickets
 		displayFolder: Resolution Measures
 		lineageTag: a1b35f62-2006-4b54-a335-d752cc73e1cf
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	measure 'Avg Satisfaction' =
@@ -538,19 +538,19 @@ table tickets
 
 	/// Monthly contracted value for clients with tickets in the cohort; not recognized revenue.
 	measure 'Monthly contract value' = CALCULATE(SUM(clients[Monthly_Value_NGN]), TREATAS(VALUES(tickets[Client_ID]), clients[Client_ID]))
-		formatString: "₦"#,0
+		formatString: """₦""#,0"
 		displayFolder: Portfolio KPIs
 
 	measure 'Annualized contract value' = 12 * [Monthly contract value]
-		formatString: "₦"#,0
+		formatString: """₦""#,0"
 		displayFolder: Portfolio KPIs
 
 	measure 'Monthly contract value m' = DIVIDE([Monthly contract value],1000000)
-		formatString: "₦"0.0"M"
+		formatString: """₦""0.0""M"""
 		displayFolder: Portfolio KPIs
 
 	measure 'Annualized contract value bn' = DIVIDE([Annualized contract value],1000000000)
-		formatString: "₦"0.00"B"
+		formatString: """₦""0.00""B"""
 		displayFolder: Portfolio KPIs
 
 	measure 'Resolution share' = DIVIDE([Resolved cohort] + 0, [Ticket intake])
@@ -570,7 +570,7 @@ table tickets
 		displayFolder: Portfolio KPIs
 
 	measure 'Top client contract value' = VAR N = SELECTEDVALUE(clients[Client_Name]) VAR C = FILTER(ADDCOLUMNS(ALLSELECTED(clients[Client_Name]), "@Value", CALCULATE([Monthly contract value])), [@Value] > 0) VAR T = TOPN(10, C, [@Value], DESC, clients[Client_Name], ASC) RETURN IF(NOT ISBLANK(N) && CONTAINS(T, clients[Client_Name], N), [Monthly contract value m])
-		formatString: "₦"0.0"M"
+		formatString: """₦""0.0""M"""
 		displayFolder: Portfolio KPIs
 
 	measure 'Slowest client P90' = VAR N = SELECTEDVALUE(clients[Client_Name]) VAR C = FILTER(ADDCOLUMNS(ALLSELECTED(clients[Client_Name]), "@P", CALCULATE([Stable client P90])), NOT ISBLANK([@P])) VAR T = TOPN(8, C, [@P], DESC, clients[Client_Name], ASC) RETURN IF(NOT ISBLANK(N) && CONTAINS(T, clients[Client_Name], N), [Stable client P90])

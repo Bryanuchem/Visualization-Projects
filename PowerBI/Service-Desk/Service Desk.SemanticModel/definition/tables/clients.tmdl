@@ -10,8 +10,8 @@ table clients
 		displayFolder: Client Measures
 		lineageTag: 2edd3700-d1fe-429d-b259-291434cc67ea
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	measure 'Avg Client Value' =
@@ -20,8 +20,8 @@ table clients
 		displayFolder: Client Measures
 		lineageTag: 61d9258d-6be9-4428-a0f1-3da64cd98fb5
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	measure 'Total Monthly Revenue' =

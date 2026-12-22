@@ -10,7 +10,7 @@ table engineers
 		isHidden
 
 
-	measure 'Tickets Per Engineer' =
+	measure 'Legacy Tickets Per Engineer' =
 			
 			DIVIDE(
 			    [Total Tickets],
@@ -19,8 +19,8 @@ table engineers
 		displayFolder: Engineer Measures
 		lineageTag: e9955bc6-cc06-4041-8085-f34dd462ac85
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	measure 'Avg Engineer Satisfaction' =
@@ -29,8 +29,8 @@ table engineers
 		displayFolder: Engineer Measures
 		lineageTag: d80857f6-9ca0-4fc3-a110-8f4133114fdc
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 		isHidden
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 
 	column Engineer_ID
